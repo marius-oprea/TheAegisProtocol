@@ -1,0 +1,14 @@
+﻿{
+  "Chart": {
+    "Symbol": "AUDUSD",
+    "Period": "h1"
+  },
+  "Parameters": {
+    "BBPeriod": 26,
+    "BBDev": 3.1,
+    "AdxThreshold": 27,
+    "MaxBBWidth": 0.05,
+    "RiskPercent": 1.0,
+    "InitialSlAtr": 5.0
+  }
+}

@@ -1,0 +1,19 @@
+﻿{
+  "Chart": {
+    "Symbol": "USDJPY",
+    "Period": "h4"
+  },
+  "Parameters": {
+    "UseHtfFilter": true,
+    "HtfTimeFrame": "D1",
+    "MaType": 0,
+    "FastPeriod": 20,
+    "SlowPeriod": 68,
+    "UseSlopeFilter": true,
+    "MaxDeviationAtr": 1.7000000000000002,
+    "TrailBufferAtr": 1.9,
+    "BreakevenTriggerAtr": 0.0,
+    "InitialSlAtr": 4.0,
+    "RiskPercent": 1.0
+  }
+}

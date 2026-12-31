@@ -1,0 +1,21 @@
+﻿{
+  "Chart": {
+    "Symbol": "GBPUSD",
+    "Period": "h4"
+  },
+  "Parameters": {
+    "BbPeriod": 20,
+    "BbStdDev": 2.0,
+    "MaxBBWidth": 0.05,
+    "UseHtfFilter": true,
+    "HtfTimeFrame": "D1",
+    "HtfMaPeriod": 50,
+    "RsiPeriod": 14,
+    "RsiOversold": 40,
+    "RsiOverbought": 60,
+    "HardSlAtr": 3.0,
+    "BreakevenAtr": 1.0,
+    "RiskPercent": 1.0,
+    "SlAtrForSizing": 3.0
+  }
+}

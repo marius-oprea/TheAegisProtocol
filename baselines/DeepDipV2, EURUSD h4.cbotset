@@ -1,0 +1,17 @@
+﻿{
+  "Chart": {
+    "Symbol": "EURUSD",
+    "Period": "h4"
+  },
+  "Parameters": {
+    "TrendSmaPeriod": 195,
+    "ExitSmaPeriod": 9,
+    "RsiPeriod": 4,
+    "RsiOversold": 20,
+    "RsiOverbought": 80,
+    "AdxMax": 30,
+    "HardSlAtr": 12.0,
+    "SlAtrMultiplier": 12.0,
+    "RiskPercent": 1.0
+  }
+}

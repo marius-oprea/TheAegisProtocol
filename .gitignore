@@ -1,0 +1,38 @@
+# ================= SENSITIVE CREDENTIALS (NEVER COMMIT) =================
+pipelines/ctid_pwd.txt
+*pwd*.txt
+*.env
+.env*
+
+# ================= LARGE TICK & MARKET DATA (HUNDREDS OF GB) ==============
+data/
+*.csv
+*.tick
+*.t1
+
+# ================= NODE.JS DEPENDENCIES & RUNTIME LOGS ====================
+node_modules/
+pipelines/node_modules/
+logs/
+*.log
+npm-debug.log*
+
+# ================= TEMPORARY BACKTEST / GA ARTIFACTS ======================
+**/tmp/
+**/ga_run_*/
+**/ga_seed_*.cbotset
+**/*.tmp
+**/opt_params.json
+
+# Keep Vault structure, benchmarks, and approved .cbotset winners,
+# while ignoring raw intermediate HTML/JSON pass dumps if any exist
+Vault/**/passes/
+Vault/**/*.html
+
+# ================= OS & IDE JUNK ==========================================
+.DS_Store
+Thumbs.db
+desktop.ini
+.vs/
+.vscode/
+*.user
