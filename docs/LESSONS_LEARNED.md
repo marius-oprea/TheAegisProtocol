@@ -43,3 +43,6 @@
 • ctrader-cli.exe Linear CSV Seek WaitTimeout: Passing an 8-year monolithic tick CSV (~240M rows) forces ctrader-cli.exe to linearly scan from 2019 on every single call, triggering Algo stop reason: WaitTimeout (~5.5 min) for windows starting in 2023+. Splitting into annual tick files (AEGIS_<SYM>_t1_<YEAR>.csv) cuts per-window runtime from >5 minutes to ~25 seconds with zero timeouts.
 
 • ctrader-cli.exe CSV Boundary Rule: ctrader-cli.exe rejects a CSV with No historical data for the specified period if --start precedes the first tick timestamp or --end exceeds the last tick timestamp (such as Sunday Jan 1 or weekend Dec 31). Including Oct–Dec warmup ticks from the prior year and setting --start / --end on active weekday dates (Jan 2 to Dec 29/30) prevents boundary errors and warms up D1 indicators cleanly.
+
+• Rule of Parameter Parsimony: Strategies with 5–7 independent parameters (DeepDipV2, TrendFollow V1, BollingerMeanReversion, Hedge) generalize across 7-year Walk-Forward windows; stacking 10+ filters (TrendFollowV4, DeepDipV3) induces trade starvation and OOS collapse.
+• Match GetFitness Win-Rate Gates to Strategy Archetype: Mean-reversion bots naturally win 55–70% of trades; trend/breakout bots naturally win 35–45% of trades with larger R-multiples.

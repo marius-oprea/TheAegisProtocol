@@ -1,0 +1,437 @@
+{
+  "8e5aac9de25b5ee0": {
+    "paramHash": "8e5aac9de25b5ee0",
+    "params": {
+      "BBPeriod": 26,
+      "BBDev": 3.1,
+      "AdxThreshold": 27,
+      "MaxBBWidth": 0.05,
+      "RiskPercent": 1,
+      "InitialSlAtr": 5
+    },
+    "updatedAt": "2027-01-01T02:00:17.742Z",
+    "label": "LEGACY_LIVE_BASELINE",
+    "fullStats": {
+      "netProfit": 116.44,
+      "roiPercent": 11.64,
+      "totalTrades": 620,
+      "winningTrades": 409,
+      "winRate": 65.97,
+      "profitFactor": 0,
+      "maxEquityDrawdownPercent": 5.63,
+      "maxConsecutiveLosses": 5,
+      "recoveryFactor": 2.07,
+      "sharpeRatio": 0.0819
+    },
+    "oosStats": {
+      "netProfit": 85.67,
+      "roiPercent": 8.57,
+      "totalTrades": 301,
+      "winningTrades": 205,
+      "winRate": 68.11,
+      "profitFactor": 0,
+      "maxEquityDrawdownPercent": 4.65,
+      "maxConsecutiveLosses": 3,
+      "recoveryFactor": 1.84,
+      "sharpeRatio": 0.1359
+    },
+    "wfoSummary": {
+      "passed": false,
+      "profitableWindows": 2,
+      "totalWindows": 7,
+      "wfe": 0.29,
+      "windowResults": [
+        {
+          "window": "W1_2020_CovidVolatility",
+          "netProfit": -21.99,
+          "roiPercent": -2.2,
+          "totalTrades": 74,
+          "winningTrades": 44,
+          "winRate": 59.46,
+          "profitFactor": 0.84,
+          "maxEquityDrawdownPercent": 5.63,
+          "maxConsecutiveLosses": 5,
+          "recoveryFactor": -0.39,
+          "sharpeRatio": -0.1098,
+          "consistencyScore": 0.42,
+          "passed": false
+        },
+        {
+          "window": "W2_2021_ReflationRange",
+          "netProfit": 2.64,
+          "roiPercent": 0.26,
+          "totalTrades": 78,
+          "winningTrades": 52,
+          "winRate": 66.67,
+          "profitFactor": 1.02,
+          "maxEquityDrawdownPercent": 2.27,
+          "maxConsecutiveLosses": 4,
+          "recoveryFactor": 0.12,
+          "sharpeRatio": 0.0188,
+          "consistencyScore": 0.2267,
+          "passed": false
+        },
+        {
+          "window": "W3_2022_InflationShock",
+          "netProfit": -1.43,
+          "roiPercent": -0.14,
+          "totalTrades": 76,
+          "winningTrades": 47,
+          "winRate": 61.84,
+          "profitFactor": 0.99,
+          "maxEquityDrawdownPercent": 3.13,
+          "maxConsecutiveLosses": 3,
+          "recoveryFactor": -0.05,
+          "sharpeRatio": -0.0036,
+          "consistencyScore": 0.0314,
+          "passed": false
+        },
+        {
+          "window": "W4_2023_RateCycle",
+          "netProfit": 51.55,
+          "roiPercent": 5.16,
+          "totalTrades": 91,
+          "winningTrades": 61,
+          "winRate": 67.03,
+          "profitFactor": 1.39,
+          "maxEquityDrawdownPercent": 3.82,
+          "maxConsecutiveLosses": 3,
+          "recoveryFactor": 1.35,
+          "sharpeRatio": 0.2598,
+          "consistencyScore": 0.5197,
+          "passed": true
+        },
+        {
+          "window": "W5_2024_Consolidation",
+          "netProfit": 77.1,
+          "roiPercent": 7.71,
+          "totalTrades": 99,
+          "winningTrades": 70,
+          "winRate": 70.71,
+          "profitFactor": 1.65,
+          "maxEquityDrawdownPercent": 3.13,
+          "maxConsecutiveLosses": 3,
+          "recoveryFactor": 2.47,
+          "sharpeRatio": 0.3544,
+          "consistencyScore": 0.8791,
+          "passed": true
+        },
+        {
+          "window": "W6_2025_TrendTransition",
+          "netProfit": 8.75,
+          "roiPercent": 0.88,
+          "totalTrades": 95,
+          "winningTrades": 61,
+          "winRate": 64.21,
+          "profitFactor": 1.06,
+          "maxEquityDrawdownPercent": 4.65,
+          "maxConsecutiveLosses": 3,
+          "recoveryFactor": 0.19,
+          "sharpeRatio": 0.05,
+          "consistencyScore": 0.1685,
+          "passed": false
+        },
+        {
+          "window": "W7_2026_LiveRegime",
+          "netProfit": -0.18,
+          "roiPercent": -0.02,
+          "totalTrades": 107,
+          "winningTrades": 74,
+          "winRate": 69.16,
+          "profitFactor": 1,
+          "maxEquityDrawdownPercent": 3.22,
+          "maxConsecutiveLosses": 3,
+          "recoveryFactor": -0.01,
+          "sharpeRatio": 0.0034,
+          "consistencyScore": 0.0018,
+          "passed": false
+        }
+      ]
+    },
+    "stability": {
+      "passed": false,
+      "plateauScore": 34.4,
+      "profitableNeighbors": 1,
+      "totalNeighbors": 10,
+      "avgRetention": 71
+    },
+    "mc": {
+      "passed": false,
+      "reason": "Insufficient trades (0 < 80)",
+      "probabilityProfit": 0,
+      "maxDrawdownPercentile95": 100,
+      "p5Profit": -1000,
+      "ruinProbability": 100
+    },
+    "aegisScore": {
+      "total": 27,
+      "breakdown": {
+        "wfo": 9,
+        "mc": 0,
+        "stability": 7,
+        "riskAdjusted": 11
+      }
+    },
+    "status": "REJECTED"
+  },
+  "89522b17bd464d9b": {
+    "paramHash": "89522b17bd464d9b",
+    "params": {
+      "AdxThreshold": 27,
+      "BBDev": 3.1,
+      "BBPeriod": 24,
+      "InitialSlAtr": 5,
+      "MaxBBWidth": 0.05,
+      "RiskPercent": 1
+    },
+    "fullStats": {
+      "netProfit": 39,
+      "roiPercent": 3.9,
+      "totalTrades": 450,
+      "winningTrades": 286,
+      "winRate": 63.56,
+      "profitFactor": 1.05,
+      "maxEquityDrawdownPercent": 6.89,
+      "maxConsecutiveLosses": 7,
+      "recoveryFactor": 0.57,
+      "sharpeRatio": 0.0416,
+      "consistencyScore": 0.0928
+    },
+    "source": "NEIGHBOR_CHECK",
+    "updatedAt": "2027-01-01T01:32:34.325Z"
+  },
+  "0247259f37eb7994": {
+    "paramHash": "0247259f37eb7994",
+    "params": {
+      "AdxThreshold": 27,
+      "BBDev": 3.1,
+      "BBPeriod": 28,
+      "InitialSlAtr": 5,
+      "MaxBBWidth": 0.05,
+      "RiskPercent": 1
+    },
+    "fullStats": {
+      "netProfit": 83.24,
+      "roiPercent": 8.32,
+      "totalTrades": 375,
+      "winningTrades": 242,
+      "winRate": 64.53,
+      "profitFactor": 1.14,
+      "maxEquityDrawdownPercent": 5.49,
+      "maxConsecutiveLosses": 7,
+      "recoveryFactor": 1.52,
+      "sharpeRatio": 0.088,
+      "consistencyScore": 0.4908
+    },
+    "source": "NEIGHBOR_CHECK",
+    "updatedAt": "2027-01-01T01:35:48.064Z"
+  },
+  "5eb0d6919b01c9cc": {
+    "paramHash": "5eb0d6919b01c9cc",
+    "params": {
+      "AdxThreshold": 27,
+      "BBDev": 3,
+      "BBPeriod": 26,
+      "InitialSlAtr": 5,
+      "MaxBBWidth": 0.05,
+      "RiskPercent": 1
+    },
+    "fullStats": {
+      "netProfit": 84.48,
+      "roiPercent": 8.45,
+      "totalTrades": 466,
+      "winningTrades": 299,
+      "winRate": 64.16,
+      "profitFactor": 1.12,
+      "maxEquityDrawdownPercent": 7.49,
+      "maxConsecutiveLosses": 6,
+      "recoveryFactor": 1.13,
+      "sharpeRatio": 0.0838,
+      "consistencyScore": 0.2159
+    },
+    "source": "NEIGHBOR_CHECK",
+    "updatedAt": "2027-01-01T01:38:58.023Z"
+  },
+  "421212ee5cf41e0a": {
+    "paramHash": "421212ee5cf41e0a",
+    "params": {
+      "AdxThreshold": 27,
+      "BBDev": 3.2,
+      "BBPeriod": 26,
+      "InitialSlAtr": 5,
+      "MaxBBWidth": 0.05,
+      "RiskPercent": 1
+    },
+    "fullStats": {
+      "netProfit": 26.3,
+      "roiPercent": 2.63,
+      "totalTrades": 354,
+      "winningTrades": 226,
+      "winRate": 63.84,
+      "profitFactor": 1.04,
+      "maxEquityDrawdownPercent": 7.2,
+      "maxConsecutiveLosses": 6,
+      "recoveryFactor": 0.37,
+      "sharpeRatio": 0.0311,
+      "consistencyScore": 0.0706
+    },
+    "source": "NEIGHBOR_CHECK",
+    "updatedAt": "2027-01-01T01:42:03.856Z"
+  },
+  "9485e8e97f531bd2": {
+    "paramHash": "9485e8e97f531bd2",
+    "params": {
+      "AdxThreshold": 24,
+      "BBDev": 3.1,
+      "BBPeriod": 26,
+      "InitialSlAtr": 5,
+      "MaxBBWidth": 0.05,
+      "RiskPercent": 1
+    },
+    "fullStats": {
+      "netProfit": 90.02,
+      "roiPercent": 9,
+      "totalTrades": 353,
+      "winningTrades": 228,
+      "winRate": 64.59,
+      "profitFactor": 1.16,
+      "maxEquityDrawdownPercent": 5.73,
+      "maxConsecutiveLosses": 4,
+      "recoveryFactor": 1.57,
+      "sharpeRatio": 0.0989,
+      "consistencyScore": 0.7456
+    },
+    "source": "NEIGHBOR_CHECK",
+    "updatedAt": "2027-01-01T01:45:07.415Z"
+  },
+  "b2acb280b37d0cf5": {
+    "paramHash": "b2acb280b37d0cf5",
+    "params": {
+      "AdxThreshold": 30,
+      "BBDev": 3.1,
+      "BBPeriod": 26,
+      "InitialSlAtr": 5,
+      "MaxBBWidth": 0.05,
+      "RiskPercent": 1
+    },
+    "fullStats": {
+      "netProfit": 83.98,
+      "roiPercent": 8.4,
+      "totalTrades": 453,
+      "winningTrades": 293,
+      "winRate": 64.68,
+      "profitFactor": 1.12,
+      "maxEquityDrawdownPercent": 6.76,
+      "maxConsecutiveLosses": 6,
+      "recoveryFactor": 1.24,
+      "sharpeRatio": 0.0823,
+      "consistencyScore": 0.3293
+    },
+    "source": "NEIGHBOR_CHECK",
+    "updatedAt": "2027-01-01T01:48:13.066Z"
+  },
+  "cdbec3889b159660": {
+    "paramHash": "cdbec3889b159660",
+    "params": {
+      "AdxThreshold": 27,
+      "BBDev": 3.1,
+      "BBPeriod": 26,
+      "InitialSlAtr": 5,
+      "MaxBBWidth": 0.045,
+      "RiskPercent": 1
+    },
+    "fullStats": {
+      "netProfit": 66.25,
+      "roiPercent": 6.63,
+      "totalTrades": 408,
+      "winningTrades": 261,
+      "winRate": 63.97,
+      "profitFactor": 1.1,
+      "maxEquityDrawdownPercent": 5.7,
+      "maxConsecutiveLosses": 5,
+      "recoveryFactor": 1.16,
+      "sharpeRatio": 0.0694,
+      "consistencyScore": 0.308
+    },
+    "source": "NEIGHBOR_CHECK",
+    "updatedAt": "2027-01-01T01:51:00.990Z"
+  },
+  "adba9162683e9a4c": {
+    "paramHash": "adba9162683e9a4c",
+    "params": {
+      "AdxThreshold": 27,
+      "BBDev": 3.1,
+      "BBPeriod": 26,
+      "InitialSlAtr": 5,
+      "MaxBBWidth": 0.055,
+      "RiskPercent": 1
+    },
+    "fullStats": {
+      "netProfit": 66.25,
+      "roiPercent": 6.63,
+      "totalTrades": 408,
+      "winningTrades": 261,
+      "winRate": 63.97,
+      "profitFactor": 1.1,
+      "maxEquityDrawdownPercent": 5.7,
+      "maxConsecutiveLosses": 5,
+      "recoveryFactor": 1.16,
+      "sharpeRatio": 0.0694,
+      "consistencyScore": 0.308
+    },
+    "source": "NEIGHBOR_CHECK",
+    "updatedAt": "2027-01-01T01:54:03.395Z"
+  },
+  "86d9c25e27852709": {
+    "paramHash": "86d9c25e27852709",
+    "params": {
+      "AdxThreshold": 27,
+      "BBDev": 3.1,
+      "BBPeriod": 26,
+      "InitialSlAtr": 4.5,
+      "MaxBBWidth": 0.05,
+      "RiskPercent": 1
+    },
+    "fullStats": {
+      "netProfit": 7.39,
+      "roiPercent": 0.74,
+      "totalTrades": 411,
+      "winningTrades": 260,
+      "winRate": 63.26,
+      "profitFactor": 1.01,
+      "maxEquityDrawdownPercent": 9.06,
+      "maxConsecutiveLosses": 5,
+      "recoveryFactor": 0.08,
+      "sharpeRatio": 0.0114,
+      "consistencyScore": 0.0491
+    },
+    "source": "NEIGHBOR_CHECK",
+    "updatedAt": "2027-01-01T01:56:47.765Z"
+  },
+  "273b5887c0527126": {
+    "paramHash": "273b5887c0527126",
+    "params": {
+      "AdxThreshold": 27,
+      "BBDev": 3.1,
+      "BBPeriod": 26,
+      "InitialSlAtr": 5.5,
+      "MaxBBWidth": 0.05,
+      "RiskPercent": 1
+    },
+    "fullStats": {
+      "netProfit": 61.22,
+      "roiPercent": 6.12,
+      "totalTrades": 407,
+      "winningTrades": 260,
+      "winRate": 63.88,
+      "profitFactor": 1.1,
+      "maxEquityDrawdownPercent": 5.25,
+      "maxConsecutiveLosses": 5,
+      "recoveryFactor": 1.17,
+      "sharpeRatio": 0.0698,
+      "consistencyScore": 0.1249
+    },
+    "source": "NEIGHBOR_CHECK",
+    "updatedAt": "2027-01-01T02:00:17.739Z"
+  }
+}

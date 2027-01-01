@@ -1,0 +1,4540 @@
+{
+  "main": {
+    "utcOffset": 0,
+    "language": "en",
+    "depositAsset": "USD",
+    "depositAssetDigits": 2,
+    "period": "h4",
+    "symbol": "EURUSD",
+    "brokerTitle": "",
+    "cBotName": "DeepDipV2",
+    "roi": 1.66,
+    "netProfit": 16.59,
+    "startingCapital": 1000,
+    "endingEquity": 1016.5899999999999,
+    "endingBalance": 1016.5899999999999,
+    "testingPeriod": {
+      "duration": "2m 28d",
+      "startDate": 1704153600000,
+      "endDate": 1711756800000,
+      "formatted": "2m 28d (02/01/2024 - 30/03/2024)"
+    },
+    "accountType": "hedging",
+    "accountLeverage": 30,
+    "data": {
+      "type": "tickDataInCSVFile",
+      "isCustom": false,
+      "customName": null
+    },
+    "spread": null,
+    "commissions": {
+      "type": "usdPerMillionUsdVolume",
+      "value": 0,
+      "applyCommissionAutomatically": false
+    },
+    "theme": "dark",
+    "titleKind": "backtesting",
+    "authorNickName": "oprea_marius",
+    "authorLink": null,
+    "cBotLink": null,
+    "embedded": false
+  },
+  "equity": {
+    "points": [
+      {
+        "balance": 1000,
+        "minEquity": 1000,
+        "maxEquity": 1000,
+        "timestamp": 1704153600000
+      },
+      {
+        "balance": 1000,
+        "minEquity": 1000,
+        "maxEquity": 1000,
+        "timestamp": 1704160800000
+      },
+      {
+        "balance": 1000,
+        "minEquity": 1000,
+        "maxEquity": 1000,
+        "timestamp": 1704175200000
+      },
+      {
+        "balance": 1000,
+        "minEquity": 999.93,
+        "maxEquity": 1000,
+        "timestamp": 1704189600000
+      },
+      {
+        "balance": 1000,
+        "minEquity": 993.38,
+        "maxEquity": 1000.14,
+        "timestamp": 1704204000000
+      },
+      {
+        "balance": 1000,
+        "minEquity": 992.52,
+        "maxEquity": 995.26,
+        "timestamp": 1704218400000
+      },
+      {
+        "balance": 1000,
+        "minEquity": 992.27,
+        "maxEquity": 994.02,
+        "timestamp": 1704232800000
+      },
+      {
+        "balance": 1000,
+        "minEquity": 992.12,
+        "maxEquity": 993.83,
+        "timestamp": 1704247200000
+      },
+      {
+        "balance": 1000,
+        "minEquity": 993.23,
+        "maxEquity": 994.64,
+        "timestamp": 1704261600000
+      },
+      {
+        "balance": 1000,
+        "minEquity": 991.85,
+        "maxEquity": 994.91,
+        "timestamp": 1704276000000
+      },
+      {
+        "balance": 1000,
+        "minEquity": 989.38,
+        "maxEquity": 992.27,
+        "timestamp": 1704290400000
+      },
+      {
+        "balance": 1000,
+        "minEquity": 988.17,
+        "maxEquity": 992.22,
+        "timestamp": 1704304800000
+      },
+      {
+        "balance": 1000,
+        "minEquity": 987.66,
+        "maxEquity": 990.94,
+        "timestamp": 1704319200000
+      },
+      {
+        "balance": 1000,
+        "minEquity": 989.78,
+        "maxEquity": 990.9,
+        "timestamp": 1704333600000
+      },
+      {
+        "balance": 1000,
+        "minEquity": 989.75,
+        "maxEquity": 991.21,
+        "timestamp": 1704348000000
+      },
+      {
+        "balance": 994.9,
+        "minEquity": 990.23,
+        "maxEquity": 995.05,
+        "timestamp": 1704362400000
+      },
+      {
+        "balance": 994.9,
+        "minEquity": 994.9,
+        "maxEquity": 994.9,
+        "timestamp": 1704376800000
+      },
+      {
+        "balance": 994.9,
+        "minEquity": 994.9,
+        "maxEquity": 994.9,
+        "timestamp": 1704391200000
+      },
+      {
+        "balance": 994.9,
+        "minEquity": 994.9,
+        "maxEquity": 994.9,
+        "timestamp": 1704405600000
+      },
+      {
+        "balance": 994.9,
+        "minEquity": 994.9,
+        "maxEquity": 994.9,
+        "timestamp": 1704420000000
+      },
+      {
+        "balance": 994.9,
+        "minEquity": 994.9,
+        "maxEquity": 994.9,
+        "timestamp": 1704434400000
+      },
+      {
+        "balance": 994.9,
+        "minEquity": 994.9,
+        "maxEquity": 994.9,
+        "timestamp": 1704448800000
+      },
+      {
+        "balance": 994.9,
+        "minEquity": 994.9,
+        "maxEquity": 994.9,
+        "timestamp": 1704463200000
+      },
+      {
+        "balance": 994.9,
+        "minEquity": 994.9,
+        "maxEquity": 994.9,
+        "timestamp": 1704477600000
+      },
+      {
+        "balance": 994.9,
+        "minEquity": 994.9,
+        "maxEquity": 994.9,
+        "timestamp": 1704664800000
+      },
+      {
+        "balance": 994.9,
+        "minEquity": 994.9,
+        "maxEquity": 994.9,
+        "timestamp": 1704679200000
+      },
+      {
+        "balance": 994.9,
+        "minEquity": 994.9,
+        "maxEquity": 994.9,
+        "timestamp": 1704693600000
+      },
+      {
+        "balance": 994.9,
+        "minEquity": 994.9,
+        "maxEquity": 994.9,
+        "timestamp": 1704708000000
+      },
+      {
+        "balance": 994.9,
+        "minEquity": 994.9,
+        "maxEquity": 994.9,
+        "timestamp": 1704722400000
+      },
+      {
+        "balance": 994.9,
+        "minEquity": 994.9,
+        "maxEquity": 994.9,
+        "timestamp": 1704736800000
+      },
+      {
+        "balance": 994.9,
+        "minEquity": 994.9,
+        "maxEquity": 994.9,
+        "timestamp": 1704751200000
+      },
+      {
+        "balance": 994.9,
+        "minEquity": 994.9,
+        "maxEquity": 994.9,
+        "timestamp": 1704765600000
+      },
+      {
+        "balance": 994.9,
+        "minEquity": 994.9,
+        "maxEquity": 994.9,
+        "timestamp": 1704780000000
+      },
+      {
+        "balance": 994.9,
+        "minEquity": 994.9,
+        "maxEquity": 994.9,
+        "timestamp": 1704794400000
+      },
+      {
+        "balance": 994.9,
+        "minEquity": 994.9,
+        "maxEquity": 994.9,
+        "timestamp": 1704808800000
+      },
+      {
+        "balance": 994.9,
+        "minEquity": 994.9,
+        "maxEquity": 994.9,
+        "timestamp": 1704823200000
+      },
+      {
+        "balance": 994.9,
+        "minEquity": 994.9,
+        "maxEquity": 994.9,
+        "timestamp": 1704837600000
+      },
+      {
+        "balance": 994.9,
+        "minEquity": 994.9,
+        "maxEquity": 994.9,
+        "timestamp": 1704852000000
+      },
+      {
+        "balance": 994.9,
+        "minEquity": 994.9,
+        "maxEquity": 994.9,
+        "timestamp": 1704866400000
+      },
+      {
+        "balance": 994.9,
+        "minEquity": 994.9,
+        "maxEquity": 994.9,
+        "timestamp": 1704880800000
+      },
+      {
+        "balance": 994.9,
+        "minEquity": 994.9,
+        "maxEquity": 994.9,
+        "timestamp": 1704895200000
+      },
+      {
+        "balance": 994.9,
+        "minEquity": 994.9,
+        "maxEquity": 994.9,
+        "timestamp": 1704909600000
+      },
+      {
+        "balance": 994.9,
+        "minEquity": 994.9,
+        "maxEquity": 994.9,
+        "timestamp": 1704924000000
+      },
+      {
+        "balance": 994.9,
+        "minEquity": 994.9,
+        "maxEquity": 994.9,
+        "timestamp": 1704938400000
+      },
+      {
+        "balance": 994.9,
+        "minEquity": 994.9,
+        "maxEquity": 994.9,
+        "timestamp": 1704952800000
+      },
+      {
+        "balance": 994.9,
+        "minEquity": 994.9,
+        "maxEquity": 994.9,
+        "timestamp": 1704967200000
+      },
+      {
+        "balance": 994.9,
+        "minEquity": 994.9,
+        "maxEquity": 994.9,
+        "timestamp": 1704981600000
+      },
+      {
+        "balance": 994.9,
+        "minEquity": 994.9,
+        "maxEquity": 994.9,
+        "timestamp": 1704996000000
+      },
+      {
+        "balance": 994.9,
+        "minEquity": 994.9,
+        "maxEquity": 994.9,
+        "timestamp": 1705010400000
+      },
+      {
+        "balance": 994.9,
+        "minEquity": 994.9,
+        "maxEquity": 994.9,
+        "timestamp": 1705024800000
+      },
+      {
+        "balance": 994.9,
+        "minEquity": 994.9,
+        "maxEquity": 994.9,
+        "timestamp": 1705039200000
+      },
+      {
+        "balance": 994.9,
+        "minEquity": 994.9,
+        "maxEquity": 994.9,
+        "timestamp": 1705053600000
+      },
+      {
+        "balance": 994.9,
+        "minEquity": 994.9,
+        "maxEquity": 994.9,
+        "timestamp": 1705068000000
+      },
+      {
+        "balance": 994.9,
+        "minEquity": 994.9,
+        "maxEquity": 994.9,
+        "timestamp": 1705082400000
+      },
+      {
+        "balance": 994.9,
+        "minEquity": 994.9,
+        "maxEquity": 994.9,
+        "timestamp": 1705269600000
+      },
+      {
+        "balance": 994.9,
+        "minEquity": 994.9,
+        "maxEquity": 994.9,
+        "timestamp": 1705284000000
+      },
+      {
+        "balance": 994.9,
+        "minEquity": 994.9,
+        "maxEquity": 994.9,
+        "timestamp": 1705298400000
+      },
+      {
+        "balance": 994.9,
+        "minEquity": 994.9,
+        "maxEquity": 994.9,
+        "timestamp": 1705312800000
+      },
+      {
+        "balance": 994.9,
+        "minEquity": 994.9,
+        "maxEquity": 994.9,
+        "timestamp": 1705327200000
+      },
+      {
+        "balance": 994.9,
+        "minEquity": 994.9,
+        "maxEquity": 994.9,
+        "timestamp": 1705341600000
+      },
+      {
+        "balance": 994.9,
+        "minEquity": 994.9,
+        "maxEquity": 994.9,
+        "timestamp": 1705356000000
+      },
+      {
+        "balance": 994.9,
+        "minEquity": 994.9,
+        "maxEquity": 994.9,
+        "timestamp": 1705370400000
+      },
+      {
+        "balance": 994.9,
+        "minEquity": 994.9,
+        "maxEquity": 994.9,
+        "timestamp": 1705384800000
+      },
+      {
+        "balance": 994.9,
+        "minEquity": 994.9,
+        "maxEquity": 994.9,
+        "timestamp": 1705399200000
+      },
+      {
+        "balance": 994.9,
+        "minEquity": 994.9,
+        "maxEquity": 994.9,
+        "timestamp": 1705413600000
+      },
+      {
+        "balance": 994.9,
+        "minEquity": 994.9,
+        "maxEquity": 994.9,
+        "timestamp": 1705428000000
+      },
+      {
+        "balance": 994.9,
+        "minEquity": 994.9,
+        "maxEquity": 994.9,
+        "timestamp": 1705442400000
+      },
+      {
+        "balance": 994.9,
+        "minEquity": 994.9,
+        "maxEquity": 994.9,
+        "timestamp": 1705456800000
+      },
+      {
+        "balance": 994.9,
+        "minEquity": 994.9,
+        "maxEquity": 994.9,
+        "timestamp": 1705471200000
+      },
+      {
+        "balance": 994.9,
+        "minEquity": 994.9,
+        "maxEquity": 994.9,
+        "timestamp": 1705485600000
+      },
+      {
+        "balance": 994.9,
+        "minEquity": 994.9,
+        "maxEquity": 994.9,
+        "timestamp": 1705500000000
+      },
+      {
+        "balance": 994.9,
+        "minEquity": 994.9,
+        "maxEquity": 994.9,
+        "timestamp": 1705514400000
+      },
+      {
+        "balance": 994.9,
+        "minEquity": 994.9,
+        "maxEquity": 994.9,
+        "timestamp": 1705528800000
+      },
+      {
+        "balance": 994.9,
+        "minEquity": 994.9,
+        "maxEquity": 994.9,
+        "timestamp": 1705543200000
+      },
+      {
+        "balance": 994.9,
+        "minEquity": 994.9,
+        "maxEquity": 994.9,
+        "timestamp": 1705557600000
+      },
+      {
+        "balance": 994.9,
+        "minEquity": 994.9,
+        "maxEquity": 994.9,
+        "timestamp": 1705572000000
+      },
+      {
+        "balance": 994.9,
+        "minEquity": 994.9,
+        "maxEquity": 994.9,
+        "timestamp": 1705586400000
+      },
+      {
+        "balance": 994.9,
+        "minEquity": 994.9,
+        "maxEquity": 994.9,
+        "timestamp": 1705600800000
+      },
+      {
+        "balance": 994.9,
+        "minEquity": 994.9,
+        "maxEquity": 994.9,
+        "timestamp": 1705615200000
+      },
+      {
+        "balance": 994.9,
+        "minEquity": 994.9,
+        "maxEquity": 994.9,
+        "timestamp": 1705629600000
+      },
+      {
+        "balance": 994.9,
+        "minEquity": 994.9,
+        "maxEquity": 994.9,
+        "timestamp": 1705644000000
+      },
+      {
+        "balance": 994.9,
+        "minEquity": 994.9,
+        "maxEquity": 994.9,
+        "timestamp": 1705658400000
+      },
+      {
+        "balance": 994.9,
+        "minEquity": 994.9,
+        "maxEquity": 994.9,
+        "timestamp": 1705672800000
+      },
+      {
+        "balance": 994.9,
+        "minEquity": 994.9,
+        "maxEquity": 994.9,
+        "timestamp": 1705687200000
+      },
+      {
+        "balance": 994.9,
+        "minEquity": 994.9,
+        "maxEquity": 994.9,
+        "timestamp": 1705874400000
+      },
+      {
+        "balance": 994.9,
+        "minEquity": 994.9,
+        "maxEquity": 994.9,
+        "timestamp": 1705888800000
+      },
+      {
+        "balance": 994.9,
+        "minEquity": 994.9,
+        "maxEquity": 994.9,
+        "timestamp": 1705903200000
+      },
+      {
+        "balance": 994.9,
+        "minEquity": 994.9,
+        "maxEquity": 994.9,
+        "timestamp": 1705917600000
+      },
+      {
+        "balance": 994.9,
+        "minEquity": 994.9,
+        "maxEquity": 994.9,
+        "timestamp": 1705932000000
+      },
+      {
+        "balance": 994.9,
+        "minEquity": 994.9,
+        "maxEquity": 994.9,
+        "timestamp": 1705946400000
+      },
+      {
+        "balance": 994.9,
+        "minEquity": 994.9,
+        "maxEquity": 994.9,
+        "timestamp": 1705960800000
+      },
+      {
+        "balance": 994.9,
+        "minEquity": 994.9,
+        "maxEquity": 994.9,
+        "timestamp": 1705975200000
+      },
+      {
+        "balance": 994.9,
+        "minEquity": 994.9,
+        "maxEquity": 994.9,
+        "timestamp": 1705989600000
+      },
+      {
+        "balance": 994.9,
+        "minEquity": 994.9,
+        "maxEquity": 994.9,
+        "timestamp": 1706004000000
+      },
+      {
+        "balance": 994.9,
+        "minEquity": 994.9,
+        "maxEquity": 994.9,
+        "timestamp": 1706018400000
+      },
+      {
+        "balance": 994.9,
+        "minEquity": 994.9,
+        "maxEquity": 994.9,
+        "timestamp": 1706032800000
+      },
+      {
+        "balance": 994.9,
+        "minEquity": 994.9,
+        "maxEquity": 994.9,
+        "timestamp": 1706047200000
+      },
+      {
+        "balance": 994.9,
+        "minEquity": 994.9,
+        "maxEquity": 994.9,
+        "timestamp": 1706061600000
+      },
+      {
+        "balance": 994.9,
+        "minEquity": 994.9,
+        "maxEquity": 994.9,
+        "timestamp": 1706076000000
+      },
+      {
+        "balance": 994.9,
+        "minEquity": 994.9,
+        "maxEquity": 994.9,
+        "timestamp": 1706090400000
+      },
+      {
+        "balance": 994.9,
+        "minEquity": 994.8299999999999,
+        "maxEquity": 994.9,
+        "timestamp": 1706104800000
+      },
+      {
+        "balance": 994.9,
+        "minEquity": 994.0799999999999,
+        "maxEquity": 998.25,
+        "timestamp": 1706119200000
+      },
+      {
+        "balance": 994.9,
+        "minEquity": 996.7099999999999,
+        "maxEquity": 999.54,
+        "timestamp": 1706133600000
+      },
+      {
+        "balance": 999.55,
+        "minEquity": 998.52,
+        "maxEquity": 1000.31,
+        "timestamp": 1706148000000
+      },
+      {
+        "balance": 999.55,
+        "minEquity": 999.55,
+        "maxEquity": 999.55,
+        "timestamp": 1706162400000
+      },
+      {
+        "balance": 999.55,
+        "minEquity": 999.55,
+        "maxEquity": 999.55,
+        "timestamp": 1706176800000
+      },
+      {
+        "balance": 999.55,
+        "minEquity": 999.55,
+        "maxEquity": 999.55,
+        "timestamp": 1706191200000
+      },
+      {
+        "balance": 999.55,
+        "minEquity": 999.55,
+        "maxEquity": 999.55,
+        "timestamp": 1706205600000
+      },
+      {
+        "balance": 999.55,
+        "minEquity": 999.55,
+        "maxEquity": 999.55,
+        "timestamp": 1706220000000
+      },
+      {
+        "balance": 999.55,
+        "minEquity": 999.55,
+        "maxEquity": 999.55,
+        "timestamp": 1706234400000
+      },
+      {
+        "balance": 999.55,
+        "minEquity": 999.55,
+        "maxEquity": 999.55,
+        "timestamp": 1706248800000
+      },
+      {
+        "balance": 999.55,
+        "minEquity": 999.55,
+        "maxEquity": 999.55,
+        "timestamp": 1706263200000
+      },
+      {
+        "balance": 999.55,
+        "minEquity": 999.55,
+        "maxEquity": 999.55,
+        "timestamp": 1706277600000
+      },
+      {
+        "balance": 999.55,
+        "minEquity": 999.55,
+        "maxEquity": 999.55,
+        "timestamp": 1706292000000
+      },
+      {
+        "balance": 999.55,
+        "minEquity": 999.55,
+        "maxEquity": 999.55,
+        "timestamp": 1706479200000
+      },
+      {
+        "balance": 999.55,
+        "minEquity": 999.55,
+        "maxEquity": 999.55,
+        "timestamp": 1706493600000
+      },
+      {
+        "balance": 999.55,
+        "minEquity": 999.55,
+        "maxEquity": 999.55,
+        "timestamp": 1706508000000
+      },
+      {
+        "balance": 999.55,
+        "minEquity": 999.55,
+        "maxEquity": 999.55,
+        "timestamp": 1706522400000
+      },
+      {
+        "balance": 999.55,
+        "minEquity": 999.55,
+        "maxEquity": 999.55,
+        "timestamp": 1706536800000
+      },
+      {
+        "balance": 999.55,
+        "minEquity": 999.55,
+        "maxEquity": 999.55,
+        "timestamp": 1706551200000
+      },
+      {
+        "balance": 999.55,
+        "minEquity": 999.55,
+        "maxEquity": 999.55,
+        "timestamp": 1706565600000
+      },
+      {
+        "balance": 999.55,
+        "minEquity": 999.55,
+        "maxEquity": 999.55,
+        "timestamp": 1706580000000
+      },
+      {
+        "balance": 999.55,
+        "minEquity": 999.55,
+        "maxEquity": 999.55,
+        "timestamp": 1706594400000
+      },
+      {
+        "balance": 999.55,
+        "minEquity": 999.55,
+        "maxEquity": 999.55,
+        "timestamp": 1706608800000
+      },
+      {
+        "balance": 999.55,
+        "minEquity": 999.55,
+        "maxEquity": 999.55,
+        "timestamp": 1706623200000
+      },
+      {
+        "balance": 999.55,
+        "minEquity": 999.55,
+        "maxEquity": 999.55,
+        "timestamp": 1706637600000
+      },
+      {
+        "balance": 999.55,
+        "minEquity": 999.55,
+        "maxEquity": 999.55,
+        "timestamp": 1706652000000
+      },
+      {
+        "balance": 999.55,
+        "minEquity": 999.55,
+        "maxEquity": 999.55,
+        "timestamp": 1706738400000
+      },
+      {
+        "balance": 999.55,
+        "minEquity": 999.55,
+        "maxEquity": 999.55,
+        "timestamp": 1706752800000
+      },
+      {
+        "balance": 999.55,
+        "minEquity": 999.55,
+        "maxEquity": 999.55,
+        "timestamp": 1706767200000
+      },
+      {
+        "balance": 999.55,
+        "minEquity": 999.55,
+        "maxEquity": 999.55,
+        "timestamp": 1706781600000
+      },
+      {
+        "balance": 999.55,
+        "minEquity": 999.55,
+        "maxEquity": 999.55,
+        "timestamp": 1706796000000
+      },
+      {
+        "balance": 999.55,
+        "minEquity": 999.4499999999999,
+        "maxEquity": 999.55,
+        "timestamp": 1706810400000
+      },
+      {
+        "balance": 999.55,
+        "minEquity": 999.26,
+        "maxEquity": 1000.4399999999999,
+        "timestamp": 1706824800000
+      },
+      {
+        "balance": 999.55,
+        "minEquity": 998.78,
+        "maxEquity": 1000,
+        "timestamp": 1706839200000
+      },
+      {
+        "balance": 999.55,
+        "minEquity": 998.5,
+        "maxEquity": 999.62,
+        "timestamp": 1706853600000
+      },
+      {
+        "balance": 999.55,
+        "minEquity": 996.99,
+        "maxEquity": 999.39,
+        "timestamp": 1706868000000
+      },
+      {
+        "balance": 1006.03,
+        "minEquity": 997.25,
+        "maxEquity": 1006.38,
+        "timestamp": 1706882400000
+      },
+      {
+        "balance": 1006.03,
+        "minEquity": 1006.03,
+        "maxEquity": 1006.03,
+        "timestamp": 1706896800000
+      },
+      {
+        "balance": 1006.03,
+        "minEquity": 1006.03,
+        "maxEquity": 1006.03,
+        "timestamp": 1707084000000
+      },
+      {
+        "balance": 1006.03,
+        "minEquity": 1006.03,
+        "maxEquity": 1006.03,
+        "timestamp": 1707098400000
+      },
+      {
+        "balance": 1006.03,
+        "minEquity": 1006.03,
+        "maxEquity": 1006.03,
+        "timestamp": 1707112800000
+      },
+      {
+        "balance": 1006.03,
+        "minEquity": 1006.03,
+        "maxEquity": 1006.03,
+        "timestamp": 1707127200000
+      },
+      {
+        "balance": 1006.03,
+        "minEquity": 1006.03,
+        "maxEquity": 1006.03,
+        "timestamp": 1707141600000
+      },
+      {
+        "balance": 1006.03,
+        "minEquity": 1006.03,
+        "maxEquity": 1006.03,
+        "timestamp": 1707156000000
+      },
+      {
+        "balance": 1006.03,
+        "minEquity": 1006.03,
+        "maxEquity": 1006.03,
+        "timestamp": 1707170400000
+      },
+      {
+        "balance": 1006.03,
+        "minEquity": 1006.03,
+        "maxEquity": 1006.03,
+        "timestamp": 1707184800000
+      },
+      {
+        "balance": 1006.03,
+        "minEquity": 1006.03,
+        "maxEquity": 1006.03,
+        "timestamp": 1707199200000
+      },
+      {
+        "balance": 1006.03,
+        "minEquity": 1006.03,
+        "maxEquity": 1006.03,
+        "timestamp": 1707213600000
+      },
+      {
+        "balance": 1006.03,
+        "minEquity": 1006.03,
+        "maxEquity": 1006.03,
+        "timestamp": 1707228000000
+      },
+      {
+        "balance": 1006.03,
+        "minEquity": 1006.03,
+        "maxEquity": 1006.03,
+        "timestamp": 1707242400000
+      },
+      {
+        "balance": 1006.03,
+        "minEquity": 1006.03,
+        "maxEquity": 1006.03,
+        "timestamp": 1707256800000
+      },
+      {
+        "balance": 1006.03,
+        "minEquity": 1006.03,
+        "maxEquity": 1006.03,
+        "timestamp": 1707271200000
+      },
+      {
+        "balance": 1006.03,
+        "minEquity": 1006.03,
+        "maxEquity": 1006.03,
+        "timestamp": 1707285600000
+      },
+      {
+        "balance": 1006.03,
+        "minEquity": 1006.03,
+        "maxEquity": 1006.03,
+        "timestamp": 1707300000000
+      },
+      {
+        "balance": 1006.03,
+        "minEquity": 1006.03,
+        "maxEquity": 1006.03,
+        "timestamp": 1707314400000
+      },
+      {
+        "balance": 1006.03,
+        "minEquity": 1006.03,
+        "maxEquity": 1006.03,
+        "timestamp": 1707328800000
+      },
+      {
+        "balance": 1006.03,
+        "minEquity": 1006.03,
+        "maxEquity": 1006.03,
+        "timestamp": 1707343200000
+      },
+      {
+        "balance": 1006.03,
+        "minEquity": 1006.03,
+        "maxEquity": 1006.03,
+        "timestamp": 1707357600000
+      },
+      {
+        "balance": 1006.03,
+        "minEquity": 1005.9499999999999,
+        "maxEquity": 1006.03,
+        "timestamp": 1707372000000
+      },
+      {
+        "balance": 1006.03,
+        "minEquity": 1005.35,
+        "maxEquity": 1007.38,
+        "timestamp": 1707386400000
+      },
+      {
+        "balance": 1009.8399999999999,
+        "minEquity": 1005.68,
+        "maxEquity": 1010.0799999999999,
+        "timestamp": 1707400800000
+      },
+      {
+        "balance": 1009.8399999999999,
+        "minEquity": 1009.8399999999999,
+        "maxEquity": 1009.8399999999999,
+        "timestamp": 1707415200000
+      },
+      {
+        "balance": 1009.8399999999999,
+        "minEquity": 1009.8399999999999,
+        "maxEquity": 1009.8399999999999,
+        "timestamp": 1707429600000
+      },
+      {
+        "balance": 1009.8399999999999,
+        "minEquity": 1009.8399999999999,
+        "maxEquity": 1009.8399999999999,
+        "timestamp": 1707444000000
+      },
+      {
+        "balance": 1009.8399999999999,
+        "minEquity": 1009.8399999999999,
+        "maxEquity": 1009.8399999999999,
+        "timestamp": 1707458400000
+      },
+      {
+        "balance": 1009.8399999999999,
+        "minEquity": 1009.8399999999999,
+        "maxEquity": 1009.8399999999999,
+        "timestamp": 1707472800000
+      },
+      {
+        "balance": 1009.8399999999999,
+        "minEquity": 1009.8399999999999,
+        "maxEquity": 1009.8399999999999,
+        "timestamp": 1707487200000
+      },
+      {
+        "balance": 1009.8399999999999,
+        "minEquity": 1009.8399999999999,
+        "maxEquity": 1009.8399999999999,
+        "timestamp": 1707501600000
+      },
+      {
+        "balance": 1009.8399999999999,
+        "minEquity": 1009.8399999999999,
+        "maxEquity": 1009.8399999999999,
+        "timestamp": 1707688800000
+      },
+      {
+        "balance": 1009.8399999999999,
+        "minEquity": 1009.8399999999999,
+        "maxEquity": 1009.8399999999999,
+        "timestamp": 1707703200000
+      },
+      {
+        "balance": 1009.8399999999999,
+        "minEquity": 1009.8399999999999,
+        "maxEquity": 1009.8399999999999,
+        "timestamp": 1707717600000
+      },
+      {
+        "balance": 1009.8399999999999,
+        "minEquity": 1009.8399999999999,
+        "maxEquity": 1009.8399999999999,
+        "timestamp": 1707732000000
+      },
+      {
+        "balance": 1009.8399999999999,
+        "minEquity": 1009.8399999999999,
+        "maxEquity": 1009.8399999999999,
+        "timestamp": 1707746400000
+      },
+      {
+        "balance": 1009.8399999999999,
+        "minEquity": 1009.8399999999999,
+        "maxEquity": 1009.8399999999999,
+        "timestamp": 1707760800000
+      },
+      {
+        "balance": 1009.8399999999999,
+        "minEquity": 1009.8399999999999,
+        "maxEquity": 1009.8399999999999,
+        "timestamp": 1707775200000
+      },
+      {
+        "balance": 1009.8399999999999,
+        "minEquity": 1009.8399999999999,
+        "maxEquity": 1009.8399999999999,
+        "timestamp": 1707789600000
+      },
+      {
+        "balance": 1009.8399999999999,
+        "minEquity": 1009.8399999999999,
+        "maxEquity": 1009.8399999999999,
+        "timestamp": 1707804000000
+      },
+      {
+        "balance": 1009.8399999999999,
+        "minEquity": 1009.8399999999999,
+        "maxEquity": 1009.8399999999999,
+        "timestamp": 1707818400000
+      },
+      {
+        "balance": 1009.8399999999999,
+        "minEquity": 1009.8399999999999,
+        "maxEquity": 1009.8399999999999,
+        "timestamp": 1707832800000
+      },
+      {
+        "balance": 1009.8399999999999,
+        "minEquity": 1009.8399999999999,
+        "maxEquity": 1009.8399999999999,
+        "timestamp": 1707847200000
+      },
+      {
+        "balance": 1009.8399999999999,
+        "minEquity": 1009.8399999999999,
+        "maxEquity": 1009.8399999999999,
+        "timestamp": 1707861600000
+      },
+      {
+        "balance": 1009.8399999999999,
+        "minEquity": 1009.8399999999999,
+        "maxEquity": 1009.8399999999999,
+        "timestamp": 1707876000000
+      },
+      {
+        "balance": 1009.8399999999999,
+        "minEquity": 1009.8399999999999,
+        "maxEquity": 1009.8399999999999,
+        "timestamp": 1707890400000
+      },
+      {
+        "balance": 1009.8399999999999,
+        "minEquity": 1009.8399999999999,
+        "maxEquity": 1009.8399999999999,
+        "timestamp": 1707904800000
+      },
+      {
+        "balance": 1009.8399999999999,
+        "minEquity": 1009.8399999999999,
+        "maxEquity": 1009.8399999999999,
+        "timestamp": 1707919200000
+      },
+      {
+        "balance": 1009.8399999999999,
+        "minEquity": 1009.8399999999999,
+        "maxEquity": 1009.8399999999999,
+        "timestamp": 1707933600000
+      },
+      {
+        "balance": 1009.8399999999999,
+        "minEquity": 1009.8399999999999,
+        "maxEquity": 1009.8399999999999,
+        "timestamp": 1707948000000
+      },
+      {
+        "balance": 1009.8399999999999,
+        "minEquity": 1009.8399999999999,
+        "maxEquity": 1009.8399999999999,
+        "timestamp": 1707962400000
+      },
+      {
+        "balance": 1009.8399999999999,
+        "minEquity": 1009.8399999999999,
+        "maxEquity": 1009.8399999999999,
+        "timestamp": 1707976800000
+      },
+      {
+        "balance": 1009.8399999999999,
+        "minEquity": 1009.8399999999999,
+        "maxEquity": 1009.8399999999999,
+        "timestamp": 1707991200000
+      },
+      {
+        "balance": 1009.8399999999999,
+        "minEquity": 1009.7699999999999,
+        "maxEquity": 1009.8399999999999,
+        "timestamp": 1708005600000
+      },
+      {
+        "balance": 1009.8399999999999,
+        "minEquity": 1007.8699999999999,
+        "maxEquity": 1010.8399999999999,
+        "timestamp": 1708020000000
+      },
+      {
+        "balance": 1009.8399999999999,
+        "minEquity": 1008.9699999999999,
+        "maxEquity": 1010.3,
+        "timestamp": 1708034400000
+      },
+      {
+        "balance": 1009.8399999999999,
+        "minEquity": 1008.68,
+        "maxEquity": 1010.2399999999999,
+        "timestamp": 1708048800000
+      },
+      {
+        "balance": 1009.8399999999999,
+        "minEquity": 1009.8599999999999,
+        "maxEquity": 1010.6199999999999,
+        "timestamp": 1708063200000
+      },
+      {
+        "balance": 1009.8399999999999,
+        "minEquity": 1009.1899999999999,
+        "maxEquity": 1010.4999999999999,
+        "timestamp": 1708077600000
+      },
+      {
+        "balance": 1011.7199999999999,
+        "minEquity": 1008.3599999999999,
+        "maxEquity": 1013.16,
+        "timestamp": 1708092000000
+      },
+      {
+        "balance": 1011.7199999999999,
+        "minEquity": 1011.7199999999999,
+        "maxEquity": 1011.7199999999999,
+        "timestamp": 1708106400000
+      },
+      {
+        "balance": 1011.7199999999999,
+        "minEquity": 1011.7199999999999,
+        "maxEquity": 1011.7199999999999,
+        "timestamp": 1708293600000
+      },
+      {
+        "balance": 1011.7199999999999,
+        "minEquity": 1011.7199999999999,
+        "maxEquity": 1011.7199999999999,
+        "timestamp": 1708308000000
+      },
+      {
+        "balance": 1011.7199999999999,
+        "minEquity": 1011.7199999999999,
+        "maxEquity": 1011.7199999999999,
+        "timestamp": 1708322400000
+      },
+      {
+        "balance": 1011.7199999999999,
+        "minEquity": 1011.7199999999999,
+        "maxEquity": 1011.7199999999999,
+        "timestamp": 1708336800000
+      },
+      {
+        "balance": 1011.7199999999999,
+        "minEquity": 1011.7199999999999,
+        "maxEquity": 1011.7199999999999,
+        "timestamp": 1708351200000
+      },
+      {
+        "balance": 1011.7199999999999,
+        "minEquity": 1011.7199999999999,
+        "maxEquity": 1011.7199999999999,
+        "timestamp": 1708365600000
+      },
+      {
+        "balance": 1011.7199999999999,
+        "minEquity": 1011.7199999999999,
+        "maxEquity": 1011.7199999999999,
+        "timestamp": 1708380000000
+      },
+      {
+        "balance": 1011.7199999999999,
+        "minEquity": 1011.7199999999999,
+        "maxEquity": 1011.7199999999999,
+        "timestamp": 1708394400000
+      },
+      {
+        "balance": 1011.7199999999999,
+        "minEquity": 1011.7199999999999,
+        "maxEquity": 1011.7199999999999,
+        "timestamp": 1708408800000
+      },
+      {
+        "balance": 1011.7199999999999,
+        "minEquity": 1011.7199999999999,
+        "maxEquity": 1011.7199999999999,
+        "timestamp": 1708423200000
+      },
+      {
+        "balance": 1011.7199999999999,
+        "minEquity": 1011.6399999999999,
+        "maxEquity": 1011.7199999999999,
+        "timestamp": 1708437600000
+      },
+      {
+        "balance": 1011.7199999999999,
+        "minEquity": 1010.0699999999999,
+        "maxEquity": 1013.05,
+        "timestamp": 1708452000000
+      },
+      {
+        "balance": 1011.7199999999999,
+        "minEquity": 1012.66,
+        "maxEquity": 1013.5199999999999,
+        "timestamp": 1708466400000
+      },
+      {
+        "balance": 1011.7199999999999,
+        "minEquity": 1012.7099999999999,
+        "maxEquity": 1013.42,
+        "timestamp": 1708480800000
+      },
+      {
+        "balance": 1011.7199999999999,
+        "minEquity": 1012.06,
+        "maxEquity": 1012.7699999999999,
+        "timestamp": 1708495200000
+      },
+      {
+        "balance": 1013.9899999999999,
+        "minEquity": 1012.4499999999999,
+        "maxEquity": 1014.9799999999999,
+        "timestamp": 1708509600000
+      },
+      {
+        "balance": 1013.9899999999999,
+        "minEquity": 1013.9899999999999,
+        "maxEquity": 1013.9899999999999,
+        "timestamp": 1708524000000
+      },
+      {
+        "balance": 1013.9899999999999,
+        "minEquity": 1013.9899999999999,
+        "maxEquity": 1013.9899999999999,
+        "timestamp": 1708538400000
+      },
+      {
+        "balance": 1013.9899999999999,
+        "minEquity": 1013.9899999999999,
+        "maxEquity": 1013.9899999999999,
+        "timestamp": 1708552800000
+      },
+      {
+        "balance": 1013.9899999999999,
+        "minEquity": 1013.9899999999999,
+        "maxEquity": 1013.9899999999999,
+        "timestamp": 1708567200000
+      },
+      {
+        "balance": 1013.9899999999999,
+        "minEquity": 1013.8799999999999,
+        "maxEquity": 1013.9899999999999,
+        "timestamp": 1708581600000
+      },
+      {
+        "balance": 1013.9899999999999,
+        "minEquity": 1008.3899999999999,
+        "maxEquity": 1013.9199999999998,
+        "timestamp": 1708596000000
+      },
+      {
+        "balance": 1013.9899999999999,
+        "minEquity": 1011.3399999999999,
+        "maxEquity": 1015.1199999999999,
+        "timestamp": 1708610400000
+      },
+      {
+        "balance": 1015.2099999999999,
+        "minEquity": 1014.7699999999999,
+        "maxEquity": 1016.9399999999999,
+        "timestamp": 1708624800000
+      },
+      {
+        "balance": 1015.2099999999999,
+        "minEquity": 1015.2099999999999,
+        "maxEquity": 1015.2099999999999,
+        "timestamp": 1708639200000
+      },
+      {
+        "balance": 1015.2099999999999,
+        "minEquity": 1015.2099999999999,
+        "maxEquity": 1015.2099999999999,
+        "timestamp": 1708653600000
+      },
+      {
+        "balance": 1015.2099999999999,
+        "minEquity": 1015.2099999999999,
+        "maxEquity": 1015.2099999999999,
+        "timestamp": 1708668000000
+      },
+      {
+        "balance": 1015.2099999999999,
+        "minEquity": 1015.2099999999999,
+        "maxEquity": 1015.2099999999999,
+        "timestamp": 1708682400000
+      },
+      {
+        "balance": 1015.2099999999999,
+        "minEquity": 1015.2099999999999,
+        "maxEquity": 1015.2099999999999,
+        "timestamp": 1708696800000
+      },
+      {
+        "balance": 1015.2099999999999,
+        "minEquity": 1015.2099999999999,
+        "maxEquity": 1015.2099999999999,
+        "timestamp": 1708711200000
+      },
+      {
+        "balance": 1015.2099999999999,
+        "minEquity": 1015.2099999999999,
+        "maxEquity": 1015.2099999999999,
+        "timestamp": 1708898400000
+      },
+      {
+        "balance": 1015.2099999999999,
+        "minEquity": 1015.2099999999999,
+        "maxEquity": 1015.2099999999999,
+        "timestamp": 1708912800000
+      },
+      {
+        "balance": 1015.2099999999999,
+        "minEquity": 1015.2099999999999,
+        "maxEquity": 1015.2099999999999,
+        "timestamp": 1708927200000
+      },
+      {
+        "balance": 1015.2099999999999,
+        "minEquity": 1015.2099999999999,
+        "maxEquity": 1015.2099999999999,
+        "timestamp": 1708941600000
+      },
+      {
+        "balance": 1015.2099999999999,
+        "minEquity": 1015.2099999999999,
+        "maxEquity": 1015.2099999999999,
+        "timestamp": 1708956000000
+      },
+      {
+        "balance": 1015.2099999999999,
+        "minEquity": 1015.2099999999999,
+        "maxEquity": 1015.2099999999999,
+        "timestamp": 1708970400000
+      },
+      {
+        "balance": 1015.2099999999999,
+        "minEquity": 1015.2099999999999,
+        "maxEquity": 1015.2099999999999,
+        "timestamp": 1708984800000
+      },
+      {
+        "balance": 1015.2099999999999,
+        "minEquity": 1015.2099999999999,
+        "maxEquity": 1015.2099999999999,
+        "timestamp": 1708999200000
+      },
+      {
+        "balance": 1015.2099999999999,
+        "minEquity": 1015.2099999999999,
+        "maxEquity": 1015.2099999999999,
+        "timestamp": 1709013600000
+      },
+      {
+        "balance": 1015.2099999999999,
+        "minEquity": 1015.2099999999999,
+        "maxEquity": 1015.2099999999999,
+        "timestamp": 1709028000000
+      },
+      {
+        "balance": 1015.2099999999999,
+        "minEquity": 1015.2099999999999,
+        "maxEquity": 1015.2099999999999,
+        "timestamp": 1709042400000
+      },
+      {
+        "balance": 1015.2099999999999,
+        "minEquity": 1015.2099999999999,
+        "maxEquity": 1015.2099999999999,
+        "timestamp": 1709056800000
+      },
+      {
+        "balance": 1015.2099999999999,
+        "minEquity": 1015.2099999999999,
+        "maxEquity": 1015.2099999999999,
+        "timestamp": 1709071200000
+      },
+      {
+        "balance": 1015.2099999999999,
+        "minEquity": 1015.2099999999999,
+        "maxEquity": 1015.2099999999999,
+        "timestamp": 1709085600000
+      },
+      {
+        "balance": 1015.2099999999999,
+        "minEquity": 1015.1099999999999,
+        "maxEquity": 1015.2099999999999,
+        "timestamp": 1709100000000
+      },
+      {
+        "balance": 1015.2099999999999,
+        "minEquity": 1012.1199999999999,
+        "maxEquity": 1015.3899999999999,
+        "timestamp": 1709114400000
+      },
+      {
+        "balance": 1015.2099999999999,
+        "minEquity": 1012.3899999999999,
+        "maxEquity": 1015.55,
+        "timestamp": 1709128800000
+      },
+      {
+        "balance": 1016.3,
+        "minEquity": 1014.5899999999999,
+        "maxEquity": 1017.04,
+        "timestamp": 1709143200000
+      },
+      {
+        "balance": 1016.3,
+        "minEquity": 1016.3,
+        "maxEquity": 1016.3,
+        "timestamp": 1709157600000
+      },
+      {
+        "balance": 1016.3,
+        "minEquity": 1016.3,
+        "maxEquity": 1016.3,
+        "timestamp": 1709244000000
+      },
+      {
+        "balance": 1016.3,
+        "minEquity": 1016.3,
+        "maxEquity": 1016.3,
+        "timestamp": 1709258400000
+      },
+      {
+        "balance": 1016.3,
+        "minEquity": 1016.3,
+        "maxEquity": 1016.3,
+        "timestamp": 1709272800000
+      },
+      {
+        "balance": 1016.3,
+        "minEquity": 1016.3,
+        "maxEquity": 1016.3,
+        "timestamp": 1709287200000
+      },
+      {
+        "balance": 1016.3,
+        "minEquity": 1016.3,
+        "maxEquity": 1016.3,
+        "timestamp": 1709301600000
+      },
+      {
+        "balance": 1016.3,
+        "minEquity": 1016.3,
+        "maxEquity": 1016.3,
+        "timestamp": 1709316000000
+      },
+      {
+        "balance": 1016.3,
+        "minEquity": 1016.3,
+        "maxEquity": 1016.3,
+        "timestamp": 1709503200000
+      },
+      {
+        "balance": 1016.3,
+        "minEquity": 1016.3,
+        "maxEquity": 1016.3,
+        "timestamp": 1709517600000
+      },
+      {
+        "balance": 1016.3,
+        "minEquity": 1016.3,
+        "maxEquity": 1016.3,
+        "timestamp": 1709532000000
+      },
+      {
+        "balance": 1016.3,
+        "minEquity": 1016.3,
+        "maxEquity": 1016.3,
+        "timestamp": 1709546400000
+      },
+      {
+        "balance": 1016.3,
+        "minEquity": 1016.3,
+        "maxEquity": 1016.3,
+        "timestamp": 1709560800000
+      },
+      {
+        "balance": 1016.3,
+        "minEquity": 1016.3,
+        "maxEquity": 1016.3,
+        "timestamp": 1709575200000
+      },
+      {
+        "balance": 1016.3,
+        "minEquity": 1016.3,
+        "maxEquity": 1016.3,
+        "timestamp": 1709589600000
+      },
+      {
+        "balance": 1016.3,
+        "minEquity": 1016.3,
+        "maxEquity": 1016.3,
+        "timestamp": 1709604000000
+      },
+      {
+        "balance": 1016.3,
+        "minEquity": 1016.3,
+        "maxEquity": 1016.3,
+        "timestamp": 1709618400000
+      },
+      {
+        "balance": 1016.3,
+        "minEquity": 1016.3,
+        "maxEquity": 1016.3,
+        "timestamp": 1709632800000
+      },
+      {
+        "balance": 1016.3,
+        "minEquity": 1016.3,
+        "maxEquity": 1016.3,
+        "timestamp": 1709647200000
+      },
+      {
+        "balance": 1016.3,
+        "minEquity": 1016.3,
+        "maxEquity": 1016.3,
+        "timestamp": 1709661600000
+      },
+      {
+        "balance": 1016.3,
+        "minEquity": 1016.3,
+        "maxEquity": 1016.3,
+        "timestamp": 1709676000000
+      },
+      {
+        "balance": 1016.3,
+        "minEquity": 1016.3,
+        "maxEquity": 1016.3,
+        "timestamp": 1709690400000
+      },
+      {
+        "balance": 1016.3,
+        "minEquity": 1016.3,
+        "maxEquity": 1016.3,
+        "timestamp": 1709704800000
+      },
+      {
+        "balance": 1016.3,
+        "minEquity": 1016.3,
+        "maxEquity": 1016.3,
+        "timestamp": 1709719200000
+      },
+      {
+        "balance": 1016.3,
+        "minEquity": 1016.3,
+        "maxEquity": 1016.3,
+        "timestamp": 1709733600000
+      },
+      {
+        "balance": 1016.3,
+        "minEquity": 1016.3,
+        "maxEquity": 1016.3,
+        "timestamp": 1709748000000
+      },
+      {
+        "balance": 1016.3,
+        "minEquity": 1016.3,
+        "maxEquity": 1016.3,
+        "timestamp": 1709762400000
+      },
+      {
+        "balance": 1016.3,
+        "minEquity": 1016.3,
+        "maxEquity": 1016.3,
+        "timestamp": 1709776800000
+      },
+      {
+        "balance": 1016.3,
+        "minEquity": 1016.3,
+        "maxEquity": 1016.3,
+        "timestamp": 1709791200000
+      },
+      {
+        "balance": 1016.3,
+        "minEquity": 1016.3,
+        "maxEquity": 1016.3,
+        "timestamp": 1709805600000
+      },
+      {
+        "balance": 1016.3,
+        "minEquity": 1016.3,
+        "maxEquity": 1016.3,
+        "timestamp": 1709820000000
+      },
+      {
+        "balance": 1016.3,
+        "minEquity": 1016.3,
+        "maxEquity": 1016.3,
+        "timestamp": 1709834400000
+      },
+      {
+        "balance": 1016.3,
+        "minEquity": 1016.3,
+        "maxEquity": 1016.3,
+        "timestamp": 1709848800000
+      },
+      {
+        "balance": 1016.3,
+        "minEquity": 1016.3,
+        "maxEquity": 1016.3,
+        "timestamp": 1709863200000
+      },
+      {
+        "balance": 1016.3,
+        "minEquity": 1016.3,
+        "maxEquity": 1016.3,
+        "timestamp": 1709877600000
+      },
+      {
+        "balance": 1016.3,
+        "minEquity": 1016.3,
+        "maxEquity": 1016.3,
+        "timestamp": 1709892000000
+      },
+      {
+        "balance": 1016.3,
+        "minEquity": 1016.3,
+        "maxEquity": 1016.3,
+        "timestamp": 1709906400000
+      },
+      {
+        "balance": 1016.3,
+        "minEquity": 1016.3,
+        "maxEquity": 1016.3,
+        "timestamp": 1709920800000
+      },
+      {
+        "balance": 1016.3,
+        "minEquity": 1016.3,
+        "maxEquity": 1016.3,
+        "timestamp": 1710104400000
+      },
+      {
+        "balance": 1016.3,
+        "minEquity": 1016.3,
+        "maxEquity": 1016.3,
+        "timestamp": 1710118800000
+      },
+      {
+        "balance": 1016.3,
+        "minEquity": 1016.3,
+        "maxEquity": 1016.3,
+        "timestamp": 1710133200000
+      },
+      {
+        "balance": 1016.3,
+        "minEquity": 1016.3,
+        "maxEquity": 1016.3,
+        "timestamp": 1710147600000
+      },
+      {
+        "balance": 1016.3,
+        "minEquity": 1016.3,
+        "maxEquity": 1016.3,
+        "timestamp": 1710162000000
+      },
+      {
+        "balance": 1016.3,
+        "minEquity": 1016.3,
+        "maxEquity": 1016.3,
+        "timestamp": 1710176400000
+      },
+      {
+        "balance": 1016.3,
+        "minEquity": 1016.3,
+        "maxEquity": 1016.3,
+        "timestamp": 1710190800000
+      },
+      {
+        "balance": 1016.3,
+        "minEquity": 1016.3,
+        "maxEquity": 1016.3,
+        "timestamp": 1710205200000
+      },
+      {
+        "balance": 1016.3,
+        "minEquity": 1016.3,
+        "maxEquity": 1016.3,
+        "timestamp": 1710219600000
+      },
+      {
+        "balance": 1016.3,
+        "minEquity": 1016.3,
+        "maxEquity": 1016.3,
+        "timestamp": 1710234000000
+      },
+      {
+        "balance": 1016.3,
+        "minEquity": 1016.3,
+        "maxEquity": 1016.3,
+        "timestamp": 1710248400000
+      },
+      {
+        "balance": 1016.3,
+        "minEquity": 1016.3,
+        "maxEquity": 1016.3,
+        "timestamp": 1710262800000
+      },
+      {
+        "balance": 1016.3,
+        "minEquity": 1016.3,
+        "maxEquity": 1016.3,
+        "timestamp": 1710277200000
+      },
+      {
+        "balance": 1016.3,
+        "minEquity": 1016.3,
+        "maxEquity": 1016.3,
+        "timestamp": 1710291600000
+      },
+      {
+        "balance": 1016.3,
+        "minEquity": 1016.3,
+        "maxEquity": 1016.3,
+        "timestamp": 1710306000000
+      },
+      {
+        "balance": 1016.3,
+        "minEquity": 1016.3,
+        "maxEquity": 1016.3,
+        "timestamp": 1710320400000
+      },
+      {
+        "balance": 1016.3,
+        "minEquity": 1016.3,
+        "maxEquity": 1016.3,
+        "timestamp": 1710334800000
+      },
+      {
+        "balance": 1016.3,
+        "minEquity": 1016.3,
+        "maxEquity": 1016.3,
+        "timestamp": 1710349200000
+      },
+      {
+        "balance": 1016.3,
+        "minEquity": 1016.3,
+        "maxEquity": 1016.3,
+        "timestamp": 1710363600000
+      },
+      {
+        "balance": 1016.3,
+        "minEquity": 1016.3,
+        "maxEquity": 1016.3,
+        "timestamp": 1710378000000
+      },
+      {
+        "balance": 1016.3,
+        "minEquity": 1016.3,
+        "maxEquity": 1016.3,
+        "timestamp": 1710392400000
+      },
+      {
+        "balance": 1016.3,
+        "minEquity": 1016.3,
+        "maxEquity": 1016.3,
+        "timestamp": 1710406800000
+      },
+      {
+        "balance": 1016.3,
+        "minEquity": 1016.3,
+        "maxEquity": 1016.3,
+        "timestamp": 1710421200000
+      },
+      {
+        "balance": 1016.3,
+        "minEquity": 1016.2199999999999,
+        "maxEquity": 1016.3,
+        "timestamp": 1710435600000
+      },
+      {
+        "balance": 1016.3,
+        "minEquity": 1015.5799999999999,
+        "maxEquity": 1016.6999999999999,
+        "timestamp": 1710450000000
+      },
+      {
+        "balance": 1016.3,
+        "minEquity": 1015.05,
+        "maxEquity": 1016.05,
+        "timestamp": 1710464400000
+      },
+      {
+        "balance": 1016.3,
+        "minEquity": 1014.75,
+        "maxEquity": 1015.4599999999999,
+        "timestamp": 1710478800000
+      },
+      {
+        "balance": 1016.3,
+        "minEquity": 1014.77,
+        "maxEquity": 1016.14,
+        "timestamp": 1710493200000
+      },
+      {
+        "balance": 1016.3,
+        "minEquity": 1015.6999999999999,
+        "maxEquity": 1017.41,
+        "timestamp": 1710507600000
+      },
+      {
+        "balance": 1016.3,
+        "minEquity": 1015.5899999999999,
+        "maxEquity": 1016.93,
+        "timestamp": 1710522000000
+      },
+      {
+        "balance": 1016.3,
+        "minEquity": 1015.79,
+        "maxEquity": 1016.5799999999999,
+        "timestamp": 1710709200000
+      },
+      {
+        "balance": 1015.9,
+        "minEquity": 1015.43,
+        "maxEquity": 1016.49,
+        "timestamp": 1710723600000
+      },
+      {
+        "balance": 1015.9,
+        "minEquity": 1015.9,
+        "maxEquity": 1015.9,
+        "timestamp": 1710738000000
+      },
+      {
+        "balance": 1015.9,
+        "minEquity": 1015.9,
+        "maxEquity": 1015.9,
+        "timestamp": 1710752400000
+      },
+      {
+        "balance": 1015.9,
+        "minEquity": 1015.9,
+        "maxEquity": 1015.9,
+        "timestamp": 1710766800000
+      },
+      {
+        "balance": 1015.9,
+        "minEquity": 1015.9,
+        "maxEquity": 1015.9,
+        "timestamp": 1710781200000
+      },
+      {
+        "balance": 1015.9,
+        "minEquity": 1015.7099999999999,
+        "maxEquity": 1015.9,
+        "timestamp": 1710795600000
+      },
+      {
+        "balance": 1015.9,
+        "minEquity": 1015.37,
+        "maxEquity": 1015.91,
+        "timestamp": 1710810000000
+      },
+      {
+        "balance": 1015.9,
+        "minEquity": 1015.13,
+        "maxEquity": 1016.11,
+        "timestamp": 1710824400000
+      },
+      {
+        "balance": 1015.9,
+        "minEquity": 1012.6899999999999,
+        "maxEquity": 1015.67,
+        "timestamp": 1710838800000
+      },
+      {
+        "balance": 1015.9,
+        "minEquity": 1011.93,
+        "maxEquity": 1014.06,
+        "timestamp": 1710853200000
+      },
+      {
+        "balance": 1015.9,
+        "minEquity": 1013.39,
+        "maxEquity": 1015,
+        "timestamp": 1710867600000
+      },
+      {
+        "balance": 1015.9,
+        "minEquity": 1014.43,
+        "maxEquity": 1015.22,
+        "timestamp": 1710882000000
+      },
+      {
+        "balance": 1014.8299999999999,
+        "minEquity": 1014.2099999999999,
+        "maxEquity": 1015.16,
+        "timestamp": 1710896400000
+      },
+      {
+        "balance": 1014.8299999999999,
+        "minEquity": 1014.8299999999999,
+        "maxEquity": 1014.8299999999999,
+        "timestamp": 1710910800000
+      },
+      {
+        "balance": 1014.8299999999999,
+        "minEquity": 1014.8299999999999,
+        "maxEquity": 1014.8299999999999,
+        "timestamp": 1710925200000
+      },
+      {
+        "balance": 1014.8299999999999,
+        "minEquity": 1014.7599999999999,
+        "maxEquity": 1014.8299999999999,
+        "timestamp": 1710939600000
+      },
+      {
+        "balance": 1016.5899999999999,
+        "minEquity": 1014.2599999999999,
+        "maxEquity": 1016.6399999999999,
+        "timestamp": 1710954000000
+      },
+      {
+        "balance": 1016.5899999999999,
+        "minEquity": 1016.5899999999999,
+        "maxEquity": 1016.5899999999999,
+        "timestamp": 1710968400000
+      },
+      {
+        "balance": 1016.5899999999999,
+        "minEquity": 1016.5899999999999,
+        "maxEquity": 1016.5899999999999,
+        "timestamp": 1710982800000
+      },
+      {
+        "balance": 1016.5899999999999,
+        "minEquity": 1016.5899999999999,
+        "maxEquity": 1016.5899999999999,
+        "timestamp": 1710997200000
+      },
+      {
+        "balance": 1016.5899999999999,
+        "minEquity": 1016.5899999999999,
+        "maxEquity": 1016.5899999999999,
+        "timestamp": 1711011600000
+      },
+      {
+        "balance": 1016.5899999999999,
+        "minEquity": 1016.5899999999999,
+        "maxEquity": 1016.5899999999999,
+        "timestamp": 1711026000000
+      },
+      {
+        "balance": 1016.5899999999999,
+        "minEquity": 1016.5899999999999,
+        "maxEquity": 1016.5899999999999,
+        "timestamp": 1711040400000
+      },
+      {
+        "balance": 1016.5899999999999,
+        "minEquity": 1016.5899999999999,
+        "maxEquity": 1016.5899999999999,
+        "timestamp": 1711054800000
+      },
+      {
+        "balance": 1016.5899999999999,
+        "minEquity": 1016.5899999999999,
+        "maxEquity": 1016.5899999999999,
+        "timestamp": 1711069200000
+      },
+      {
+        "balance": 1016.5899999999999,
+        "minEquity": 1016.5899999999999,
+        "maxEquity": 1016.5899999999999,
+        "timestamp": 1711083600000
+      },
+      {
+        "balance": 1016.5899999999999,
+        "minEquity": 1016.5899999999999,
+        "maxEquity": 1016.5899999999999,
+        "timestamp": 1711098000000
+      },
+      {
+        "balance": 1016.5899999999999,
+        "minEquity": 1016.5899999999999,
+        "maxEquity": 1016.5899999999999,
+        "timestamp": 1711112400000
+      },
+      {
+        "balance": 1016.5899999999999,
+        "minEquity": 1016.5899999999999,
+        "maxEquity": 1016.5899999999999,
+        "timestamp": 1711126800000
+      },
+      {
+        "balance": 1016.5899999999999,
+        "minEquity": 1016.5899999999999,
+        "maxEquity": 1016.5899999999999,
+        "timestamp": 1711314000000
+      },
+      {
+        "balance": 1016.5899999999999,
+        "minEquity": 1016.5899999999999,
+        "maxEquity": 1016.5899999999999,
+        "timestamp": 1711328400000
+      },
+      {
+        "balance": 1016.5899999999999,
+        "minEquity": 1016.5899999999999,
+        "maxEquity": 1016.5899999999999,
+        "timestamp": 1711342800000
+      },
+      {
+        "balance": 1016.5899999999999,
+        "minEquity": 1016.5899999999999,
+        "maxEquity": 1016.5899999999999,
+        "timestamp": 1711357200000
+      },
+      {
+        "balance": 1016.5899999999999,
+        "minEquity": 1016.5899999999999,
+        "maxEquity": 1016.5899999999999,
+        "timestamp": 1711371600000
+      },
+      {
+        "balance": 1016.5899999999999,
+        "minEquity": 1016.5899999999999,
+        "maxEquity": 1016.5899999999999,
+        "timestamp": 1711386000000
+      },
+      {
+        "balance": 1016.5899999999999,
+        "minEquity": 1016.5899999999999,
+        "maxEquity": 1016.5899999999999,
+        "timestamp": 1711400400000
+      },
+      {
+        "balance": 1016.5899999999999,
+        "minEquity": 1016.5899999999999,
+        "maxEquity": 1016.5899999999999,
+        "timestamp": 1711414800000
+      },
+      {
+        "balance": 1016.5899999999999,
+        "minEquity": 1016.5899999999999,
+        "maxEquity": 1016.5899999999999,
+        "timestamp": 1711429200000
+      },
+      {
+        "balance": 1016.5899999999999,
+        "minEquity": 1016.5899999999999,
+        "maxEquity": 1016.5899999999999,
+        "timestamp": 1711443600000
+      },
+      {
+        "balance": 1016.5899999999999,
+        "minEquity": 1016.5899999999999,
+        "maxEquity": 1016.5899999999999,
+        "timestamp": 1711458000000
+      },
+      {
+        "balance": 1016.5899999999999,
+        "minEquity": 1016.5899999999999,
+        "maxEquity": 1016.5899999999999,
+        "timestamp": 1711472400000
+      },
+      {
+        "balance": 1016.5899999999999,
+        "minEquity": 1016.5899999999999,
+        "maxEquity": 1016.5899999999999,
+        "timestamp": 1711486800000
+      },
+      {
+        "balance": 1016.5899999999999,
+        "minEquity": 1016.5899999999999,
+        "maxEquity": 1016.5899999999999,
+        "timestamp": 1711501200000
+      },
+      {
+        "balance": 1016.5899999999999,
+        "minEquity": 1016.5899999999999,
+        "maxEquity": 1016.5899999999999,
+        "timestamp": 1711515600000
+      },
+      {
+        "balance": 1016.5899999999999,
+        "minEquity": 1016.5899999999999,
+        "maxEquity": 1016.5899999999999,
+        "timestamp": 1711530000000
+      },
+      {
+        "balance": 1016.5899999999999,
+        "minEquity": 1016.5899999999999,
+        "maxEquity": 1016.5899999999999,
+        "timestamp": 1711544400000
+      },
+      {
+        "balance": 1016.5899999999999,
+        "minEquity": 1016.5899999999999,
+        "maxEquity": 1016.5899999999999,
+        "timestamp": 1711558800000
+      },
+      {
+        "balance": 1016.5899999999999,
+        "minEquity": 1016.5899999999999,
+        "maxEquity": 1016.5899999999999,
+        "timestamp": 1711573200000
+      },
+      {
+        "balance": 1016.5899999999999,
+        "minEquity": 1016.5899999999999,
+        "maxEquity": 1016.5899999999999,
+        "timestamp": 1711587600000
+      },
+      {
+        "balance": 1016.5899999999999,
+        "minEquity": 1016.5899999999999,
+        "maxEquity": 1016.5899999999999,
+        "timestamp": 1711602000000
+      },
+      {
+        "balance": 1016.5899999999999,
+        "minEquity": 1016.5899999999999,
+        "maxEquity": 1016.5899999999999,
+        "timestamp": 1711616400000
+      },
+      {
+        "balance": 1016.5899999999999,
+        "minEquity": 1016.5899999999999,
+        "maxEquity": 1016.5899999999999,
+        "timestamp": 1711630800000
+      },
+      {
+        "balance": 1016.5899999999999,
+        "minEquity": 1016.5899999999999,
+        "maxEquity": 1016.5899999999999,
+        "timestamp": 1711645200000
+      },
+      {
+        "balance": 1016.5899999999999,
+        "minEquity": 1016.5899999999999,
+        "maxEquity": 1016.5899999999999,
+        "timestamp": 1711659600000
+      },
+      {
+        "balance": 1016.5899999999999,
+        "minEquity": 1016.5899999999999,
+        "maxEquity": 1016.5899999999999,
+        "timestamp": 1711674000000
+      },
+      {
+        "balance": 1016.5899999999999,
+        "minEquity": 1016.5899999999999,
+        "maxEquity": 1016.5899999999999,
+        "timestamp": 1711688400000
+      },
+      {
+        "balance": 1016.5899999999999,
+        "minEquity": 1016.5899999999999,
+        "maxEquity": 1016.5899999999999,
+        "timestamp": 1711702800000
+      },
+      {
+        "balance": 1016.5899999999999,
+        "minEquity": 1016.5899999999999,
+        "maxEquity": 1016.5899999999999,
+        "timestamp": 1711717200000
+      },
+      {
+        "balance": 1016.5899999999999,
+        "minEquity": 1016.5899999999999,
+        "maxEquity": 1016.5899999999999,
+        "timestamp": 1711731600000
+      },
+      {
+        "balance": 1016.5899999999999,
+        "minEquity": 1016.5899999999999,
+        "maxEquity": 1016.5899999999999,
+        "timestamp": 1711745940070
+      }
+    ],
+    "maxBalanceDrawdownPercent": 0.5100000000000023,
+    "maxEquityDrawdownPercent": 1.247825304457378,
+    "maxBalanceDrawdownAbsolute": 5.100000000000023,
+    "maxEquityDrawdownAbsolute": 12.480000000000018,
+    "tradePoints": [
+      {
+        "balance": 1000,
+        "minEquity": 1000,
+        "maxEquity": 1000,
+        "timestamp": 1704153600000,
+        "maxDrawdownAbsolute": 0,
+        "maxDrawdownFraction": 0
+      },
+      {
+        "balance": 994.9,
+        "minEquity": 987.66,
+        "maxEquity": 1000.14,
+        "timestamp": 1704362400074,
+        "maxDrawdownAbsolute": 12.480000000000018,
+        "maxDrawdownFraction": 0.012478253044573779
+      },
+      {
+        "balance": 999.55,
+        "minEquity": 994.0799999999999,
+        "maxEquity": 1000.31,
+        "timestamp": 1706148000237,
+        "maxDrawdownAbsolute": 6.060000000000059,
+        "maxDrawdownFraction": 0.006059151718759433
+      },
+      {
+        "balance": 1006.03,
+        "minEquity": 996.99,
+        "maxEquity": 1006.38,
+        "timestamp": 1706882400042,
+        "maxDrawdownAbsolute": 9.129999999999995,
+        "maxDrawdownFraction": 0.009072119875196244
+      },
+      {
+        "balance": 1009.8399999999999,
+        "minEquity": 1005.35,
+        "maxEquity": 1010.0799999999999,
+        "timestamp": 1707400800091,
+        "maxDrawdownAbsolute": 4.399999999999977,
+        "maxDrawdownFraction": 0.004356090606684597
+      },
+      {
+        "balance": 1011.7199999999999,
+        "minEquity": 1007.8699999999999,
+        "maxEquity": 1013.16,
+        "timestamp": 1708092000092,
+        "maxDrawdownAbsolute": 4.800000000000068,
+        "maxDrawdownFraction": 0.004737652493189692
+      },
+      {
+        "balance": 1013.9899999999999,
+        "minEquity": 1010.0699999999999,
+        "maxEquity": 1014.9799999999999,
+        "timestamp": 1708509600716,
+        "maxDrawdownAbsolute": 3.090000000000032,
+        "maxDrawdownFraction": 0.0030498637924908523
+      },
+      {
+        "balance": 1015.2099999999999,
+        "minEquity": 1008.3899999999999,
+        "maxEquity": 1016.9399999999999,
+        "timestamp": 1708624800063,
+        "maxDrawdownAbsolute": 6.590000000000032,
+        "maxDrawdownFraction": 0.006492738773177829
+      },
+      {
+        "balance": 1016.3,
+        "minEquity": 1012.1199999999999,
+        "maxEquity": 1017.04,
+        "timestamp": 1709143200308,
+        "maxDrawdownAbsolute": 4.82000000000005,
+        "maxDrawdownFraction": 0.004739709324050633
+      },
+      {
+        "balance": 1015.9,
+        "minEquity": 1014.75,
+        "maxEquity": 1017.41,
+        "timestamp": 1710723602667,
+        "maxDrawdownAbsolute": 2.2899999999999636,
+        "maxDrawdownFraction": 0.0022516321875245453
+      },
+      {
+        "balance": 1014.8299999999999,
+        "minEquity": 1011.93,
+        "maxEquity": 1016.11,
+        "timestamp": 1710896402761,
+        "maxDrawdownAbsolute": 5.480000000000018,
+        "maxDrawdownFraction": 0.005386225808671055
+      },
+      {
+        "balance": 1016.5899999999999,
+        "minEquity": 1014.2599999999999,
+        "maxEquity": 1016.6399999999999,
+        "timestamp": 1710954005350,
+        "maxDrawdownAbsolute": 3.150000000000091,
+        "maxDrawdownFraction": 0.0030960969520646454
+      }
+    ],
+    "defaultXAxisMode": "time"
+  },
+  "tradeStatistics": {
+    "netProfit": {
+      "all": 16.59,
+      "long": -3.72,
+      "short": 20.31
+    },
+    "profitFactor": {
+      "all": 3.53,
+      "long": 0.43,
+      "short": 0
+    },
+    "commissions": {
+      "all": -0.66,
+      "long": -0.3,
+      "short": -0.36
+    },
+    "swaps": {
+      "all": -0.52,
+      "long": -0.57,
+      "short": 0.05
+    },
+    "totalTrades": {
+      "all": 11,
+      "long": 5,
+      "short": 6
+    },
+    "winningTrades": {
+      "all": 8,
+      "long": 2,
+      "short": 6
+    },
+    "maxConsecutiveWinningTrades": {
+      "all": 7,
+      "long": 1,
+      "short": 6
+    },
+    "largestWinningTrade": {
+      "all": 6.48,
+      "long": 1.76,
+      "short": 6.48
+    },
+    "losingTrades": {
+      "all": 3,
+      "long": 3,
+      "short": 0
+    },
+    "maxConsecutiveLosingTrades": {
+      "all": 2,
+      "long": 2,
+      "short": 0
+    },
+    "largestLosingTrade": {
+      "all": -5.1,
+      "long": -5.1,
+      "short": 0
+    },
+    "averageTrade": {
+      "all": 1.51,
+      "long": -0.74,
+      "short": 3.39
+    }
+  },
+  "parameters": [
+    {
+      "group": "Strategy",
+      "displayName": "Trend SMA",
+      "propertyName": "TrendSmaPeriod",
+      "value": 195
+    },
+    {
+      "group": "Strategy",
+      "displayName": "Exit SMA",
+      "propertyName": "ExitSmaPeriod",
+      "value": 9
+    },
+    {
+      "group": "Strategy",
+      "displayName": "RSI Period",
+      "propertyName": "RsiPeriod",
+      "value": 4
+    },
+    {
+      "group": "Strategy",
+      "displayName": "RSI Oversold",
+      "propertyName": "RsiOversold",
+      "value": 20
+    },
+    {
+      "group": "Strategy",
+      "displayName": "RSI Overbought",
+      "propertyName": "RsiOverbought",
+      "value": 80
+    },
+    {
+      "group": "Strategy",
+      "displayName": "ADX Max (Range Filter)",
+      "propertyName": "AdxMax",
+      "value": 30
+    },
+    {
+      "group": "Strategy",
+      "displayName": "Hard SL (xATR)",
+      "propertyName": "HardSlAtr",
+      "value": 12
+    },
+    {
+      "group": "Money",
+      "displayName": "Initial SL (xATR)",
+      "propertyName": "SlAtrMultiplier",
+      "value": 12
+    },
+    {
+      "group": "Strategy",
+      "displayName": "Risk %",
+      "propertyName": "RiskPercent",
+      "value": 1
+    }
+  ],
+  "usedSymbols": [
+    {
+      "symbol": "EURUSD",
+      "period": "h4",
+      "swapTime": "22:00",
+      "baseAsset": "EUR",
+      "baseAssetDigits": 2,
+      "quoteAsset": "USD",
+      "quoteAssetDigits": 2,
+      "commissions": {
+        "type": "usdPerMillionUsdVolume",
+        "value": 30,
+        "applyCommissionAutomatically": false
+      },
+      "swapLong": -0.73,
+      "swapShort": 0.07,
+      "threeDaySwaps": "wednesday",
+      "weekendSwaps": false,
+      "swapPeriods": 24,
+      "gracePeriods": 0,
+      "digits": 5,
+      "lotSize": 100000,
+      "stepVolume": 1000,
+      "pipPosition": 4,
+      "swapCalculationType": "pips"
+    }
+  ],
+  "positions": {
+    "columns": [
+      "id",
+      "symbol",
+      "quantity",
+      "volume",
+      "direction",
+      "entryPrice",
+      "tp",
+      "sl",
+      "commissions",
+      "closingCommissions",
+      "created",
+      "label",
+      "comment",
+      "pips",
+      "net",
+      "gross",
+      "swaps"
+    ],
+    "items": [],
+    "marginUsed": 0,
+    "freeMargin": 1016.5899999999999,
+    "marginLevel": null,
+    "unrealizedNet": 0,
+    "unrealizedGross": 0
+  },
+  "orders": {
+    "columns": [
+      "id",
+      "symbol",
+      "direction",
+      "created",
+      "quantity",
+      "volume",
+      "orderType",
+      "submittedPrice",
+      "distance",
+      "tp",
+      "sl",
+      "expiryDate",
+      "currentPrice",
+      "limitRange",
+      "comment",
+      "label"
+    ],
+    "items": []
+  },
+  "history": {
+    "columns": [
+      "id",
+      "symbol",
+      "direction",
+      "net",
+      "gross",
+      "entryTime",
+      "closeTime",
+      "entryPrice",
+      "closePrice",
+      "swaps",
+      "commissions",
+      "volume",
+      "label",
+      "comment",
+      "quantity",
+      "pips"
+    ],
+    "items": [
+      {
+        "symbol": "EURUSD",
+        "direction": "buy",
+        "id": 2,
+        "net": -5.1,
+        "gross": -4.75,
+        "entryTime": 1704189600224,
+        "closeTime": 1704362400074,
+        "entryPrice": 1.1015,
+        "closePrice": 1.09675,
+        "commissions": -0.06,
+        "swaps": -0.29000000000000004,
+        "volume": 1000,
+        "label": "DeepDipV2_Hour4_EURUSD",
+        "comment": null,
+        "balance": 994.9,
+        "quantity": 0.01,
+        "pips": -47.5
+      },
+      {
+        "symbol": "EURUSD",
+        "direction": "sell",
+        "id": 4,
+        "net": 4.65,
+        "gross": 4.69,
+        "entryTime": 1706104800094,
+        "closeTime": 1706148000237,
+        "entryPrice": 1.09249,
+        "closePrice": 1.0878,
+        "commissions": -0.06,
+        "swaps": 0.02,
+        "volume": 1000,
+        "label": "DeepDipV2_Hour4_EURUSD",
+        "comment": null,
+        "balance": 999.55,
+        "quantity": 0.01,
+        "pips": 46.89999999999999
+      },
+      {
+        "symbol": "EURUSD",
+        "direction": "sell",
+        "id": 6,
+        "net": 6.48,
+        "gross": 6.53,
+        "entryTime": 1706810400988,
+        "closeTime": 1706882400042,
+        "entryPrice": 1.08727,
+        "closePrice": 1.08074,
+        "commissions": -0.06,
+        "swaps": 0.01,
+        "volume": 1000,
+        "label": "DeepDipV2_Hour4_EURUSD",
+        "comment": null,
+        "balance": 1006.03,
+        "quantity": 0.01,
+        "pips": 65.3
+      },
+      {
+        "symbol": "EURUSD",
+        "direction": "sell",
+        "id": 8,
+        "net": 3.81,
+        "gross": 3.87,
+        "entryTime": 1707372000204,
+        "closeTime": 1707400800091,
+        "entryPrice": 1.07828,
+        "closePrice": 1.07441,
+        "commissions": -0.06,
+        "swaps": 0,
+        "volume": 1000,
+        "label": "DeepDipV2_Hour4_EURUSD",
+        "comment": null,
+        "balance": 1009.8399999999999,
+        "quantity": 0.01,
+        "pips": 38.7
+      },
+      {
+        "symbol": "EURUSD",
+        "direction": "sell",
+        "id": 10,
+        "net": 1.88,
+        "gross": 1.93,
+        "entryTime": 1708005600255,
+        "closeTime": 1708092000092,
+        "entryPrice": 1.07659,
+        "closePrice": 1.07466,
+        "commissions": -0.06,
+        "swaps": 0.01,
+        "volume": 1000,
+        "label": "DeepDipV2_Hour4_EURUSD",
+        "comment": null,
+        "balance": 1011.7199999999999,
+        "quantity": 0.01,
+        "pips": 19.3
+      },
+      {
+        "symbol": "EURUSD",
+        "direction": "sell",
+        "id": 12,
+        "net": 2.2699999999999996,
+        "gross": 2.32,
+        "entryTime": 1708437600005,
+        "closeTime": 1708509600716,
+        "entryPrice": 1.08232,
+        "closePrice": 1.08,
+        "commissions": -0.06,
+        "swaps": 0.01,
+        "volume": 1000,
+        "label": "DeepDipV2_Hour4_EURUSD",
+        "comment": null,
+        "balance": 1013.9899999999999,
+        "quantity": 0.01,
+        "pips": 23.2
+      },
+      {
+        "symbol": "EURUSD",
+        "direction": "sell",
+        "id": 14,
+        "net": 1.22,
+        "gross": 1.28,
+        "entryTime": 1708581600310,
+        "closeTime": 1708624800063,
+        "entryPrice": 1.08331,
+        "closePrice": 1.08203,
+        "commissions": -0.06,
+        "swaps": 0,
+        "volume": 1000,
+        "label": "DeepDipV2_Hour4_EURUSD",
+        "comment": null,
+        "balance": 1015.2099999999999,
+        "quantity": 0.01,
+        "pips": 12.8
+      },
+      {
+        "symbol": "EURUSD",
+        "direction": "buy",
+        "id": 16,
+        "net": 1.0899999999999999,
+        "gross": 1.15,
+        "entryTime": 1709100000097,
+        "closeTime": 1709143200308,
+        "entryPrice": 1.08269,
+        "closePrice": 1.08384,
+        "commissions": -0.06,
+        "swaps": 0,
+        "volume": 1000,
+        "label": "DeepDipV2_Hour4_EURUSD",
+        "comment": null,
+        "balance": 1016.3,
+        "quantity": 0.01,
+        "pips": 11.5
+      },
+      {
+        "symbol": "EURUSD",
+        "direction": "buy",
+        "id": 18,
+        "net": -0.4,
+        "gross": -0.2,
+        "entryTime": 1710435600088,
+        "closeTime": 1710723602667,
+        "entryPrice": 1.08872,
+        "closePrice": 1.08852,
+        "commissions": -0.06,
+        "swaps": -0.14,
+        "volume": 1000,
+        "label": "DeepDipV2_Hour4_EURUSD",
+        "comment": null,
+        "balance": 1015.9,
+        "quantity": 0.01,
+        "pips": -2
+      },
+      {
+        "symbol": "EURUSD",
+        "direction": "buy",
+        "id": 20,
+        "net": -1.0699999999999998,
+        "gross": -0.87,
+        "entryTime": 1710795600090,
+        "closeTime": 1710896402761,
+        "entryPrice": 1.08731,
+        "closePrice": 1.08644,
+        "commissions": -0.06,
+        "swaps": -0.14,
+        "volume": 1000,
+        "label": "DeepDipV2_Hour4_EURUSD",
+        "comment": null,
+        "balance": 1014.8299999999999,
+        "quantity": 0.01,
+        "pips": -8.7
+      },
+      {
+        "symbol": "EURUSD",
+        "direction": "buy",
+        "id": 22,
+        "net": 1.76,
+        "gross": 1.82,
+        "entryTime": 1710939601129,
+        "closeTime": 1710954005350,
+        "entryPrice": 1.08424,
+        "closePrice": 1.08606,
+        "commissions": -0.06,
+        "swaps": 0,
+        "volume": 1000,
+        "label": "DeepDipV2_Hour4_EURUSD",
+        "comment": null,
+        "balance": 1016.5899999999999,
+        "quantity": 0.01,
+        "pips": 18.2
+      }
+    ]
+  },
+  "entries": {
+    "entriesByHours": {
+      "zero": {
+        "totalTrades": 0
+      },
+      "one": {
+        "totalTrades": 0
+      },
+      "two": {
+        "totalTrades": 0
+      },
+      "three": {
+        "totalTrades": 0
+      },
+      "four": {
+        "totalTrades": 0
+      },
+      "five": {
+        "totalTrades": 0
+      },
+      "six": {
+        "totalTrades": 3
+      },
+      "seven": {
+        "totalTrades": 0
+      },
+      "eight": {
+        "totalTrades": 0
+      },
+      "nine": {
+        "totalTrades": 0
+      },
+      "ten": {
+        "totalTrades": 1
+      },
+      "eleven": {
+        "totalTrades": 0
+      },
+      "twelve": {
+        "totalTrades": 0
+      },
+      "thirteen": {
+        "totalTrades": 1
+      },
+      "fourteen": {
+        "totalTrades": 3
+      },
+      "fifteen": {
+        "totalTrades": 0
+      },
+      "sixteen": {
+        "totalTrades": 0
+      },
+      "seventeen": {
+        "totalTrades": 1
+      },
+      "eighteen": {
+        "totalTrades": 1
+      },
+      "nineteen": {
+        "totalTrades": 0
+      },
+      "twenty": {
+        "totalTrades": 0
+      },
+      "twentyOne": {
+        "totalTrades": 1
+      },
+      "twentyTwo": {
+        "totalTrades": 0
+      },
+      "twentyThree": {
+        "totalTrades": 0
+      }
+    },
+    "entriesByWeekdays": {
+      "sunday": {
+        "totalTrades": 0
+      },
+      "monday": {
+        "totalTrades": 1
+      },
+      "tuesday": {
+        "totalTrades": 2
+      },
+      "wednesday": {
+        "totalTrades": 3
+      },
+      "thursday": {
+        "totalTrades": 5
+      },
+      "friday": {
+        "totalTrades": 0
+      },
+      "saturday": {
+        "totalTrades": 0
+      }
+    },
+    "entriesByMonths": {
+      "january": {
+        "totalTrades": 2
+      },
+      "february": {
+        "totalTrades": 6
+      },
+      "march": {
+        "totalTrades": 3
+      },
+      "april": {
+        "totalTrades": 0
+      },
+      "may": {
+        "totalTrades": 0
+      },
+      "june": {
+        "totalTrades": 0
+      },
+      "july": {
+        "totalTrades": 0
+      },
+      "august": {
+        "totalTrades": 0
+      },
+      "september": {
+        "totalTrades": 0
+      },
+      "october": {
+        "totalTrades": 0
+      },
+      "november": {
+        "totalTrades": 0
+      },
+      "december": {
+        "totalTrades": 0
+      }
+    }
+  },
+  "profitsLosses": {
+    "profitsLossesByHours": {
+      "zero": {
+        "winningTrades": 0,
+        "losingTrades": 0
+      },
+      "one": {
+        "winningTrades": 0,
+        "losingTrades": 0
+      },
+      "two": {
+        "winningTrades": 0,
+        "losingTrades": 0
+      },
+      "three": {
+        "winningTrades": 0,
+        "losingTrades": 0
+      },
+      "four": {
+        "winningTrades": 0,
+        "losingTrades": 0
+      },
+      "five": {
+        "winningTrades": 0,
+        "losingTrades": 0
+      },
+      "six": {
+        "winningTrades": 3,
+        "losingTrades": 0
+      },
+      "seven": {
+        "winningTrades": 0,
+        "losingTrades": 0
+      },
+      "eight": {
+        "winningTrades": 0,
+        "losingTrades": 0
+      },
+      "nine": {
+        "winningTrades": 0,
+        "losingTrades": 0
+      },
+      "ten": {
+        "winningTrades": 0,
+        "losingTrades": 1
+      },
+      "eleven": {
+        "winningTrades": 0,
+        "losingTrades": 0
+      },
+      "twelve": {
+        "winningTrades": 0,
+        "losingTrades": 0
+      },
+      "thirteen": {
+        "winningTrades": 1,
+        "losingTrades": 0
+      },
+      "fourteen": {
+        "winningTrades": 3,
+        "losingTrades": 0
+      },
+      "fifteen": {
+        "winningTrades": 0,
+        "losingTrades": 0
+      },
+      "sixteen": {
+        "winningTrades": 0,
+        "losingTrades": 0
+      },
+      "seventeen": {
+        "winningTrades": 0,
+        "losingTrades": 1
+      },
+      "eighteen": {
+        "winningTrades": 1,
+        "losingTrades": 0
+      },
+      "nineteen": {
+        "winningTrades": 0,
+        "losingTrades": 0
+      },
+      "twenty": {
+        "winningTrades": 0,
+        "losingTrades": 0
+      },
+      "twentyOne": {
+        "winningTrades": 0,
+        "losingTrades": 1
+      },
+      "twentyTwo": {
+        "winningTrades": 0,
+        "losingTrades": 0
+      },
+      "twentyThree": {
+        "winningTrades": 0,
+        "losingTrades": 0
+      }
+    },
+    "profitsLossesByWeekdays": {
+      "sunday": {
+        "winningTrades": 0,
+        "losingTrades": 0
+      },
+      "monday": {
+        "winningTrades": 0,
+        "losingTrades": 1
+      },
+      "tuesday": {
+        "winningTrades": 1,
+        "losingTrades": 1
+      },
+      "wednesday": {
+        "winningTrades": 3,
+        "losingTrades": 0
+      },
+      "thursday": {
+        "winningTrades": 4,
+        "losingTrades": 1
+      },
+      "friday": {
+        "winningTrades": 0,
+        "losingTrades": 0
+      },
+      "saturday": {
+        "winningTrades": 0,
+        "losingTrades": 0
+      }
+    },
+    "profitsLossesByMonth": {
+      "january": {
+        "winningTrades": 1,
+        "losingTrades": 1
+      },
+      "february": {
+        "winningTrades": 6,
+        "losingTrades": 0
+      },
+      "march": {
+        "winningTrades": 1,
+        "losingTrades": 2
+      },
+      "april": {
+        "winningTrades": 0,
+        "losingTrades": 0
+      },
+      "may": {
+        "winningTrades": 0,
+        "losingTrades": 0
+      },
+      "june": {
+        "winningTrades": 0,
+        "losingTrades": 0
+      },
+      "july": {
+        "winningTrades": 0,
+        "losingTrades": 0
+      },
+      "august": {
+        "winningTrades": 0,
+        "losingTrades": 0
+      },
+      "september": {
+        "winningTrades": 0,
+        "losingTrades": 0
+      },
+      "october": {
+        "winningTrades": 0,
+        "losingTrades": 0
+      },
+      "november": {
+        "winningTrades": 0,
+        "losingTrades": 0
+      },
+      "december": {
+        "winningTrades": 0,
+        "losingTrades": 0
+      }
+    }
+  },
+  "roi": {
+    "period1w": {
+      "totalRoi": 0,
+      "points": [
+        {
+          "timestamp": 1711314000000,
+          "roi": 0
+        },
+        {
+          "timestamp": 1711324800000,
+          "roi": 0
+        },
+        {
+          "timestamp": 1711411200000,
+          "roi": 0
+        },
+        {
+          "timestamp": 1711497600000,
+          "roi": 0
+        },
+        {
+          "timestamp": 1711584000000,
+          "roi": 0
+        },
+        {
+          "timestamp": 1711670400000,
+          "roi": 0
+        },
+        {
+          "timestamp": 1711745940070,
+          "roi": 0
+        }
+      ]
+    },
+    "period1m": {
+      "totalRoi": 0.028534881432644266,
+      "points": [
+        {
+          "timestamp": 1709244000000,
+          "roi": 0
+        },
+        {
+          "timestamp": 1709251200000,
+          "roi": 0
+        },
+        {
+          "timestamp": 1709337600000,
+          "roi": 0
+        },
+        {
+          "timestamp": 1709510400000,
+          "roi": 0
+        },
+        {
+          "timestamp": 1709596800000,
+          "roi": 0
+        },
+        {
+          "timestamp": 1709683200000,
+          "roi": 0
+        },
+        {
+          "timestamp": 1709769600000,
+          "roi": 0
+        },
+        {
+          "timestamp": 1709856000000,
+          "roi": 0
+        },
+        {
+          "timestamp": 1709942400000,
+          "roi": 0
+        },
+        {
+          "timestamp": 1710115200000,
+          "roi": 0
+        },
+        {
+          "timestamp": 1710201600000,
+          "roi": 0
+        },
+        {
+          "timestamp": 1710288000000,
+          "roi": 0
+        },
+        {
+          "timestamp": 1710374400000,
+          "roi": 0
+        },
+        {
+          "timestamp": 1710460800000,
+          "roi": 0
+        },
+        {
+          "timestamp": 1710547200000,
+          "roi": 0
+        },
+        {
+          "timestamp": 1710720000000,
+          "roi": 0
+        },
+        {
+          "timestamp": 1710806400000,
+          "roi": -0.03935845714847754
+        },
+        {
+          "timestamp": 1710892800000,
+          "roi": -0.03935845714847754
+        },
+        {
+          "timestamp": 1710979200000,
+          "roi": 0.028534881432644266
+        },
+        {
+          "timestamp": 1711065600000,
+          "roi": 0.028534881432644266
+        },
+        {
+          "timestamp": 1711152000000,
+          "roi": 0.028534881432644266
+        },
+        {
+          "timestamp": 1711324800000,
+          "roi": 0.028534881432644266
+        },
+        {
+          "timestamp": 1711411200000,
+          "roi": 0.028534881432644266
+        },
+        {
+          "timestamp": 1711497600000,
+          "roi": 0.028534881432644266
+        },
+        {
+          "timestamp": 1711584000000,
+          "roi": 0.028534881432644266
+        },
+        {
+          "timestamp": 1711670400000,
+          "roi": 0.028534881432644266
+        },
+        {
+          "timestamp": 1711745940070,
+          "roi": 0.028534881432644266
+        }
+      ]
+    },
+    "period3m": {
+      "totalRoi": 1.6589999999999918,
+      "points": [
+        {
+          "timestamp": 1704153600000,
+          "roi": 0
+        },
+        {
+          "timestamp": 1704240000000,
+          "roi": 0
+        },
+        {
+          "timestamp": 1704326400000,
+          "roi": 0
+        },
+        {
+          "timestamp": 1704412800000,
+          "roi": -0.5100000000000023
+        },
+        {
+          "timestamp": 1704499200000,
+          "roi": -0.5100000000000023
+        },
+        {
+          "timestamp": 1704672000000,
+          "roi": -0.5100000000000023
+        },
+        {
+          "timestamp": 1704758400000,
+          "roi": -0.5100000000000023
+        },
+        {
+          "timestamp": 1704844800000,
+          "roi": -0.5100000000000023
+        },
+        {
+          "timestamp": 1704931200000,
+          "roi": -0.5100000000000023
+        },
+        {
+          "timestamp": 1705017600000,
+          "roi": -0.5100000000000023
+        },
+        {
+          "timestamp": 1705104000000,
+          "roi": -0.5100000000000023
+        },
+        {
+          "timestamp": 1705276800000,
+          "roi": -0.5100000000000023
+        },
+        {
+          "timestamp": 1705363200000,
+          "roi": -0.5100000000000023
+        },
+        {
+          "timestamp": 1705449600000,
+          "roi": -0.5100000000000023
+        },
+        {
+          "timestamp": 1705536000000,
+          "roi": -0.5100000000000023
+        },
+        {
+          "timestamp": 1705622400000,
+          "roi": -0.5100000000000023
+        },
+        {
+          "timestamp": 1705708800000,
+          "roi": -0.5100000000000023
+        },
+        {
+          "timestamp": 1705881600000,
+          "roi": -0.5100000000000023
+        },
+        {
+          "timestamp": 1705968000000,
+          "roi": -0.5100000000000023
+        },
+        {
+          "timestamp": 1706054400000,
+          "roi": -0.5100000000000023
+        },
+        {
+          "timestamp": 1706140800000,
+          "roi": -0.5100000000000023
+        },
+        {
+          "timestamp": 1706227200000,
+          "roi": -0.04500000000000455
+        },
+        {
+          "timestamp": 1706313600000,
+          "roi": -0.04500000000000455
+        },
+        {
+          "timestamp": 1706486400000,
+          "roi": -0.04500000000000455
+        },
+        {
+          "timestamp": 1706572800000,
+          "roi": -0.04500000000000455
+        },
+        {
+          "timestamp": 1706659200000,
+          "roi": -0.04500000000000455
+        },
+        {
+          "timestamp": 1706745600000,
+          "roi": -0.04500000000000455
+        },
+        {
+          "timestamp": 1706832000000,
+          "roi": -0.04500000000000455
+        },
+        {
+          "timestamp": 1706918400000,
+          "roi": 0.6029999999999973
+        },
+        {
+          "timestamp": 1707091200000,
+          "roi": 0.6029999999999973
+        },
+        {
+          "timestamp": 1707177600000,
+          "roi": 0.6029999999999973
+        },
+        {
+          "timestamp": 1707264000000,
+          "roi": 0.6029999999999973
+        },
+        {
+          "timestamp": 1707350400000,
+          "roi": 0.6029999999999973
+        },
+        {
+          "timestamp": 1707436800000,
+          "roi": 0.9839999999999918
+        },
+        {
+          "timestamp": 1707523200000,
+          "roi": 0.9839999999999918
+        },
+        {
+          "timestamp": 1707696000000,
+          "roi": 0.9839999999999918
+        },
+        {
+          "timestamp": 1707782400000,
+          "roi": 0.9839999999999918
+        },
+        {
+          "timestamp": 1707868800000,
+          "roi": 0.9839999999999918
+        },
+        {
+          "timestamp": 1707955200000,
+          "roi": 0.9839999999999918
+        },
+        {
+          "timestamp": 1708041600000,
+          "roi": 0.9839999999999918
+        },
+        {
+          "timestamp": 1708128000000,
+          "roi": 1.1719999999999913
+        },
+        {
+          "timestamp": 1708300800000,
+          "roi": 1.1719999999999913
+        },
+        {
+          "timestamp": 1708387200000,
+          "roi": 1.1719999999999913
+        },
+        {
+          "timestamp": 1708473600000,
+          "roi": 1.1719999999999913
+        },
+        {
+          "timestamp": 1708560000000,
+          "roi": 1.3989999999999896
+        },
+        {
+          "timestamp": 1708646400000,
+          "roi": 1.5209999999999924
+        },
+        {
+          "timestamp": 1708732800000,
+          "roi": 1.5209999999999924
+        },
+        {
+          "timestamp": 1708905600000,
+          "roi": 1.5209999999999924
+        },
+        {
+          "timestamp": 1708992000000,
+          "roi": 1.5209999999999924
+        },
+        {
+          "timestamp": 1709078400000,
+          "roi": 1.5209999999999924
+        },
+        {
+          "timestamp": 1709164800000,
+          "roi": 1.6299999999999955
+        },
+        {
+          "timestamp": 1709251200000,
+          "roi": 1.6299999999999955
+        },
+        {
+          "timestamp": 1709337600000,
+          "roi": 1.6299999999999955
+        },
+        {
+          "timestamp": 1709510400000,
+          "roi": 1.6299999999999955
+        },
+        {
+          "timestamp": 1709596800000,
+          "roi": 1.6299999999999955
+        },
+        {
+          "timestamp": 1709683200000,
+          "roi": 1.6299999999999955
+        },
+        {
+          "timestamp": 1709769600000,
+          "roi": 1.6299999999999955
+        },
+        {
+          "timestamp": 1709856000000,
+          "roi": 1.6299999999999955
+        },
+        {
+          "timestamp": 1709942400000,
+          "roi": 1.6299999999999955
+        },
+        {
+          "timestamp": 1710115200000,
+          "roi": 1.6299999999999955
+        },
+        {
+          "timestamp": 1710201600000,
+          "roi": 1.6299999999999955
+        },
+        {
+          "timestamp": 1710288000000,
+          "roi": 1.6299999999999955
+        },
+        {
+          "timestamp": 1710374400000,
+          "roi": 1.6299999999999955
+        },
+        {
+          "timestamp": 1710460800000,
+          "roi": 1.6299999999999955
+        },
+        {
+          "timestamp": 1710547200000,
+          "roi": 1.6299999999999955
+        },
+        {
+          "timestamp": 1710720000000,
+          "roi": 1.6299999999999955
+        },
+        {
+          "timestamp": 1710806400000,
+          "roi": 1.5899999999999976
+        },
+        {
+          "timestamp": 1710892800000,
+          "roi": 1.5899999999999976
+        },
+        {
+          "timestamp": 1710979200000,
+          "roi": 1.6589999999999918
+        },
+        {
+          "timestamp": 1711065600000,
+          "roi": 1.6589999999999918
+        },
+        {
+          "timestamp": 1711152000000,
+          "roi": 1.6589999999999918
+        },
+        {
+          "timestamp": 1711324800000,
+          "roi": 1.6589999999999918
+        },
+        {
+          "timestamp": 1711411200000,
+          "roi": 1.6589999999999918
+        },
+        {
+          "timestamp": 1711497600000,
+          "roi": 1.6589999999999918
+        },
+        {
+          "timestamp": 1711584000000,
+          "roi": 1.6589999999999918
+        },
+        {
+          "timestamp": 1711670400000,
+          "roi": 1.6589999999999918
+        },
+        {
+          "timestamp": 1711745940070,
+          "roi": 1.6589999999999918
+        }
+      ]
+    },
+    "period6m": {
+      "totalRoi": 1.6589999999999918,
+      "points": [
+        {
+          "timestamp": 1704153600000,
+          "roi": 0
+        },
+        {
+          "timestamp": 1704240000000,
+          "roi": 0
+        },
+        {
+          "timestamp": 1704326400000,
+          "roi": 0
+        },
+        {
+          "timestamp": 1704412800000,
+          "roi": -0.5100000000000023
+        },
+        {
+          "timestamp": 1704499200000,
+          "roi": -0.5100000000000023
+        },
+        {
+          "timestamp": 1704672000000,
+          "roi": -0.5100000000000023
+        },
+        {
+          "timestamp": 1704758400000,
+          "roi": -0.5100000000000023
+        },
+        {
+          "timestamp": 1704844800000,
+          "roi": -0.5100000000000023
+        },
+        {
+          "timestamp": 1704931200000,
+          "roi": -0.5100000000000023
+        },
+        {
+          "timestamp": 1705017600000,
+          "roi": -0.5100000000000023
+        },
+        {
+          "timestamp": 1705104000000,
+          "roi": -0.5100000000000023
+        },
+        {
+          "timestamp": 1705276800000,
+          "roi": -0.5100000000000023
+        },
+        {
+          "timestamp": 1705363200000,
+          "roi": -0.5100000000000023
+        },
+        {
+          "timestamp": 1705449600000,
+          "roi": -0.5100000000000023
+        },
+        {
+          "timestamp": 1705536000000,
+          "roi": -0.5100000000000023
+        },
+        {
+          "timestamp": 1705622400000,
+          "roi": -0.5100000000000023
+        },
+        {
+          "timestamp": 1705708800000,
+          "roi": -0.5100000000000023
+        },
+        {
+          "timestamp": 1705881600000,
+          "roi": -0.5100000000000023
+        },
+        {
+          "timestamp": 1705968000000,
+          "roi": -0.5100000000000023
+        },
+        {
+          "timestamp": 1706054400000,
+          "roi": -0.5100000000000023
+        },
+        {
+          "timestamp": 1706140800000,
+          "roi": -0.5100000000000023
+        },
+        {
+          "timestamp": 1706227200000,
+          "roi": -0.04500000000000455
+        },
+        {
+          "timestamp": 1706313600000,
+          "roi": -0.04500000000000455
+        },
+        {
+          "timestamp": 1706486400000,
+          "roi": -0.04500000000000455
+        },
+        {
+          "timestamp": 1706572800000,
+          "roi": -0.04500000000000455
+        },
+        {
+          "timestamp": 1706659200000,
+          "roi": -0.04500000000000455
+        },
+        {
+          "timestamp": 1706745600000,
+          "roi": -0.04500000000000455
+        },
+        {
+          "timestamp": 1706832000000,
+          "roi": -0.04500000000000455
+        },
+        {
+          "timestamp": 1706918400000,
+          "roi": 0.6029999999999973
+        },
+        {
+          "timestamp": 1707091200000,
+          "roi": 0.6029999999999973
+        },
+        {
+          "timestamp": 1707177600000,
+          "roi": 0.6029999999999973
+        },
+        {
+          "timestamp": 1707264000000,
+          "roi": 0.6029999999999973
+        },
+        {
+          "timestamp": 1707350400000,
+          "roi": 0.6029999999999973
+        },
+        {
+          "timestamp": 1707436800000,
+          "roi": 0.9839999999999918
+        },
+        {
+          "timestamp": 1707523200000,
+          "roi": 0.9839999999999918
+        },
+        {
+          "timestamp": 1707696000000,
+          "roi": 0.9839999999999918
+        },
+        {
+          "timestamp": 1707782400000,
+          "roi": 0.9839999999999918
+        },
+        {
+          "timestamp": 1707868800000,
+          "roi": 0.9839999999999918
+        },
+        {
+          "timestamp": 1707955200000,
+          "roi": 0.9839999999999918
+        },
+        {
+          "timestamp": 1708041600000,
+          "roi": 0.9839999999999918
+        },
+        {
+          "timestamp": 1708128000000,
+          "roi": 1.1719999999999913
+        },
+        {
+          "timestamp": 1708300800000,
+          "roi": 1.1719999999999913
+        },
+        {
+          "timestamp": 1708387200000,
+          "roi": 1.1719999999999913
+        },
+        {
+          "timestamp": 1708473600000,
+          "roi": 1.1719999999999913
+        },
+        {
+          "timestamp": 1708560000000,
+          "roi": 1.3989999999999896
+        },
+        {
+          "timestamp": 1708646400000,
+          "roi": 1.5209999999999924
+        },
+        {
+          "timestamp": 1708732800000,
+          "roi": 1.5209999999999924
+        },
+        {
+          "timestamp": 1708905600000,
+          "roi": 1.5209999999999924
+        },
+        {
+          "timestamp": 1708992000000,
+          "roi": 1.5209999999999924
+        },
+        {
+          "timestamp": 1709078400000,
+          "roi": 1.5209999999999924
+        },
+        {
+          "timestamp": 1709164800000,
+          "roi": 1.6299999999999955
+        },
+        {
+          "timestamp": 1709251200000,
+          "roi": 1.6299999999999955
+        },
+        {
+          "timestamp": 1709337600000,
+          "roi": 1.6299999999999955
+        },
+        {
+          "timestamp": 1709510400000,
+          "roi": 1.6299999999999955
+        },
+        {
+          "timestamp": 1709596800000,
+          "roi": 1.6299999999999955
+        },
+        {
+          "timestamp": 1709683200000,
+          "roi": 1.6299999999999955
+        },
+        {
+          "timestamp": 1709769600000,
+          "roi": 1.6299999999999955
+        },
+        {
+          "timestamp": 1709856000000,
+          "roi": 1.6299999999999955
+        },
+        {
+          "timestamp": 1709942400000,
+          "roi": 1.6299999999999955
+        },
+        {
+          "timestamp": 1710115200000,
+          "roi": 1.6299999999999955
+        },
+        {
+          "timestamp": 1710201600000,
+          "roi": 1.6299999999999955
+        },
+        {
+          "timestamp": 1710288000000,
+          "roi": 1.6299999999999955
+        },
+        {
+          "timestamp": 1710374400000,
+          "roi": 1.6299999999999955
+        },
+        {
+          "timestamp": 1710460800000,
+          "roi": 1.6299999999999955
+        },
+        {
+          "timestamp": 1710547200000,
+          "roi": 1.6299999999999955
+        },
+        {
+          "timestamp": 1710720000000,
+          "roi": 1.6299999999999955
+        },
+        {
+          "timestamp": 1710806400000,
+          "roi": 1.5899999999999976
+        },
+        {
+          "timestamp": 1710892800000,
+          "roi": 1.5899999999999976
+        },
+        {
+          "timestamp": 1710979200000,
+          "roi": 1.6589999999999918
+        },
+        {
+          "timestamp": 1711065600000,
+          "roi": 1.6589999999999918
+        },
+        {
+          "timestamp": 1711152000000,
+          "roi": 1.6589999999999918
+        },
+        {
+          "timestamp": 1711324800000,
+          "roi": 1.6589999999999918
+        },
+        {
+          "timestamp": 1711411200000,
+          "roi": 1.6589999999999918
+        },
+        {
+          "timestamp": 1711497600000,
+          "roi": 1.6589999999999918
+        },
+        {
+          "timestamp": 1711584000000,
+          "roi": 1.6589999999999918
+        },
+        {
+          "timestamp": 1711670400000,
+          "roi": 1.6589999999999918
+        },
+        {
+          "timestamp": 1711745940070,
+          "roi": 1.6589999999999918
+        }
+      ]
+    },
+    "period1y": {
+      "totalRoi": 1.6589999999999918,
+      "points": [
+        {
+          "timestamp": 1704153600000,
+          "roi": 0
+        },
+        {
+          "timestamp": 1704240000000,
+          "roi": 0
+        },
+        {
+          "timestamp": 1704326400000,
+          "roi": 0
+        },
+        {
+          "timestamp": 1704412800000,
+          "roi": -0.5100000000000023
+        },
+        {
+          "timestamp": 1704499200000,
+          "roi": -0.5100000000000023
+        },
+        {
+          "timestamp": 1704672000000,
+          "roi": -0.5100000000000023
+        },
+        {
+          "timestamp": 1704758400000,
+          "roi": -0.5100000000000023
+        },
+        {
+          "timestamp": 1704844800000,
+          "roi": -0.5100000000000023
+        },
+        {
+          "timestamp": 1704931200000,
+          "roi": -0.5100000000000023
+        },
+        {
+          "timestamp": 1705017600000,
+          "roi": -0.5100000000000023
+        },
+        {
+          "timestamp": 1705104000000,
+          "roi": -0.5100000000000023
+        },
+        {
+          "timestamp": 1705276800000,
+          "roi": -0.5100000000000023
+        },
+        {
+          "timestamp": 1705363200000,
+          "roi": -0.5100000000000023
+        },
+        {
+          "timestamp": 1705449600000,
+          "roi": -0.5100000000000023
+        },
+        {
+          "timestamp": 1705536000000,
+          "roi": -0.5100000000000023
+        },
+        {
+          "timestamp": 1705622400000,
+          "roi": -0.5100000000000023
+        },
+        {
+          "timestamp": 1705708800000,
+          "roi": -0.5100000000000023
+        },
+        {
+          "timestamp": 1705881600000,
+          "roi": -0.5100000000000023
+        },
+        {
+          "timestamp": 1705968000000,
+          "roi": -0.5100000000000023
+        },
+        {
+          "timestamp": 1706054400000,
+          "roi": -0.5100000000000023
+        },
+        {
+          "timestamp": 1706140800000,
+          "roi": -0.5100000000000023
+        },
+        {
+          "timestamp": 1706227200000,
+          "roi": -0.04500000000000455
+        },
+        {
+          "timestamp": 1706313600000,
+          "roi": -0.04500000000000455
+        },
+        {
+          "timestamp": 1706486400000,
+          "roi": -0.04500000000000455
+        },
+        {
+          "timestamp": 1706572800000,
+          "roi": -0.04500000000000455
+        },
+        {
+          "timestamp": 1706659200000,
+          "roi": -0.04500000000000455
+        },
+        {
+          "timestamp": 1706745600000,
+          "roi": -0.04500000000000455
+        },
+        {
+          "timestamp": 1706832000000,
+          "roi": -0.04500000000000455
+        },
+        {
+          "timestamp": 1706918400000,
+          "roi": 0.6029999999999973
+        },
+        {
+          "timestamp": 1707091200000,
+          "roi": 0.6029999999999973
+        },
+        {
+          "timestamp": 1707177600000,
+          "roi": 0.6029999999999973
+        },
+        {
+          "timestamp": 1707264000000,
+          "roi": 0.6029999999999973
+        },
+        {
+          "timestamp": 1707350400000,
+          "roi": 0.6029999999999973
+        },
+        {
+          "timestamp": 1707436800000,
+          "roi": 0.9839999999999918
+        },
+        {
+          "timestamp": 1707523200000,
+          "roi": 0.9839999999999918
+        },
+        {
+          "timestamp": 1707696000000,
+          "roi": 0.9839999999999918
+        },
+        {
+          "timestamp": 1707782400000,
+          "roi": 0.9839999999999918
+        },
+        {
+          "timestamp": 1707868800000,
+          "roi": 0.9839999999999918
+        },
+        {
+          "timestamp": 1707955200000,
+          "roi": 0.9839999999999918
+        },
+        {
+          "timestamp": 1708041600000,
+          "roi": 0.9839999999999918
+        },
+        {
+          "timestamp": 1708128000000,
+          "roi": 1.1719999999999913
+        },
+        {
+          "timestamp": 1708300800000,
+          "roi": 1.1719999999999913
+        },
+        {
+          "timestamp": 1708387200000,
+          "roi": 1.1719999999999913
+        },
+        {
+          "timestamp": 1708473600000,
+          "roi": 1.1719999999999913
+        },
+        {
+          "timestamp": 1708560000000,
+          "roi": 1.3989999999999896
+        },
+        {
+          "timestamp": 1708646400000,
+          "roi": 1.5209999999999924
+        },
+        {
+          "timestamp": 1708732800000,
+          "roi": 1.5209999999999924
+        },
+        {
+          "timestamp": 1708905600000,
+          "roi": 1.5209999999999924
+        },
+        {
+          "timestamp": 1708992000000,
+          "roi": 1.5209999999999924
+        },
+        {
+          "timestamp": 1709078400000,
+          "roi": 1.5209999999999924
+        },
+        {
+          "timestamp": 1709164800000,
+          "roi": 1.6299999999999955
+        },
+        {
+          "timestamp": 1709251200000,
+          "roi": 1.6299999999999955
+        },
+        {
+          "timestamp": 1709337600000,
+          "roi": 1.6299999999999955
+        },
+        {
+          "timestamp": 1709510400000,
+          "roi": 1.6299999999999955
+        },
+        {
+          "timestamp": 1709596800000,
+          "roi": 1.6299999999999955
+        },
+        {
+          "timestamp": 1709683200000,
+          "roi": 1.6299999999999955
+        },
+        {
+          "timestamp": 1709769600000,
+          "roi": 1.6299999999999955
+        },
+        {
+          "timestamp": 1709856000000,
+          "roi": 1.6299999999999955
+        },
+        {
+          "timestamp": 1709942400000,
+          "roi": 1.6299999999999955
+        },
+        {
+          "timestamp": 1710115200000,
+          "roi": 1.6299999999999955
+        },
+        {
+          "timestamp": 1710201600000,
+          "roi": 1.6299999999999955
+        },
+        {
+          "timestamp": 1710288000000,
+          "roi": 1.6299999999999955
+        },
+        {
+          "timestamp": 1710374400000,
+          "roi": 1.6299999999999955
+        },
+        {
+          "timestamp": 1710460800000,
+          "roi": 1.6299999999999955
+        },
+        {
+          "timestamp": 1710547200000,
+          "roi": 1.6299999999999955
+        },
+        {
+          "timestamp": 1710720000000,
+          "roi": 1.6299999999999955
+        },
+        {
+          "timestamp": 1710806400000,
+          "roi": 1.5899999999999976
+        },
+        {
+          "timestamp": 1710892800000,
+          "roi": 1.5899999999999976
+        },
+        {
+          "timestamp": 1710979200000,
+          "roi": 1.6589999999999918
+        },
+        {
+          "timestamp": 1711065600000,
+          "roi": 1.6589999999999918
+        },
+        {
+          "timestamp": 1711152000000,
+          "roi": 1.6589999999999918
+        },
+        {
+          "timestamp": 1711324800000,
+          "roi": 1.6589999999999918
+        },
+        {
+          "timestamp": 1711411200000,
+          "roi": 1.6589999999999918
+        },
+        {
+          "timestamp": 1711497600000,
+          "roi": 1.6589999999999918
+        },
+        {
+          "timestamp": 1711584000000,
+          "roi": 1.6589999999999918
+        },
+        {
+          "timestamp": 1711670400000,
+          "roi": 1.6589999999999918
+        },
+        {
+          "timestamp": 1711745940070,
+          "roi": 1.6589999999999918
+        }
+      ]
+    },
+    "periodAll": {
+      "totalRoi": 1.6589999999999918,
+      "points": [
+        {
+          "timestamp": 1704153600000,
+          "roi": 0
+        },
+        {
+          "timestamp": 1704240000000,
+          "roi": 0
+        },
+        {
+          "timestamp": 1704326400000,
+          "roi": 0
+        },
+        {
+          "timestamp": 1704412800000,
+          "roi": -0.5100000000000023
+        },
+        {
+          "timestamp": 1704499200000,
+          "roi": -0.5100000000000023
+        },
+        {
+          "timestamp": 1704672000000,
+          "roi": -0.5100000000000023
+        },
+        {
+          "timestamp": 1704758400000,
+          "roi": -0.5100000000000023
+        },
+        {
+          "timestamp": 1704844800000,
+          "roi": -0.5100000000000023
+        },
+        {
+          "timestamp": 1704931200000,
+          "roi": -0.5100000000000023
+        },
+        {
+          "timestamp": 1705017600000,
+          "roi": -0.5100000000000023
+        },
+        {
+          "timestamp": 1705104000000,
+          "roi": -0.5100000000000023
+        },
+        {
+          "timestamp": 1705276800000,
+          "roi": -0.5100000000000023
+        },
+        {
+          "timestamp": 1705363200000,
+          "roi": -0.5100000000000023
+        },
+        {
+          "timestamp": 1705449600000,
+          "roi": -0.5100000000000023
+        },
+        {
+          "timestamp": 1705536000000,
+          "roi": -0.5100000000000023
+        },
+        {
+          "timestamp": 1705622400000,
+          "roi": -0.5100000000000023
+        },
+        {
+          "timestamp": 1705708800000,
+          "roi": -0.5100000000000023
+        },
+        {
+          "timestamp": 1705881600000,
+          "roi": -0.5100000000000023
+        },
+        {
+          "timestamp": 1705968000000,
+          "roi": -0.5100000000000023
+        },
+        {
+          "timestamp": 1706054400000,
+          "roi": -0.5100000000000023
+        },
+        {
+          "timestamp": 1706140800000,
+          "roi": -0.5100000000000023
+        },
+        {
+          "timestamp": 1706227200000,
+          "roi": -0.04500000000000455
+        },
+        {
+          "timestamp": 1706313600000,
+          "roi": -0.04500000000000455
+        },
+        {
+          "timestamp": 1706486400000,
+          "roi": -0.04500000000000455
+        },
+        {
+          "timestamp": 1706572800000,
+          "roi": -0.04500000000000455
+        },
+        {
+          "timestamp": 1706659200000,
+          "roi": -0.04500000000000455
+        },
+        {
+          "timestamp": 1706745600000,
+          "roi": -0.04500000000000455
+        },
+        {
+          "timestamp": 1706832000000,
+          "roi": -0.04500000000000455
+        },
+        {
+          "timestamp": 1706918400000,
+          "roi": 0.6029999999999973
+        },
+        {
+          "timestamp": 1707091200000,
+          "roi": 0.6029999999999973
+        },
+        {
+          "timestamp": 1707177600000,
+          "roi": 0.6029999999999973
+        },
+        {
+          "timestamp": 1707264000000,
+          "roi": 0.6029999999999973
+        },
+        {
+          "timestamp": 1707350400000,
+          "roi": 0.6029999999999973
+        },
+        {
+          "timestamp": 1707436800000,
+          "roi": 0.9839999999999918
+        },
+        {
+          "timestamp": 1707523200000,
+          "roi": 0.9839999999999918
+        },
+        {
+          "timestamp": 1707696000000,
+          "roi": 0.9839999999999918
+        },
+        {
+          "timestamp": 1707782400000,
+          "roi": 0.9839999999999918
+        },
+        {
+          "timestamp": 1707868800000,
+          "roi": 0.9839999999999918
+        },
+        {
+          "timestamp": 1707955200000,
+          "roi": 0.9839999999999918
+        },
+        {
+          "timestamp": 1708041600000,
+          "roi": 0.9839999999999918
+        },
+        {
+          "timestamp": 1708128000000,
+          "roi": 1.1719999999999913
+        },
+        {
+          "timestamp": 1708300800000,
+          "roi": 1.1719999999999913
+        },
+        {
+          "timestamp": 1708387200000,
+          "roi": 1.1719999999999913
+        },
+        {
+          "timestamp": 1708473600000,
+          "roi": 1.1719999999999913
+        },
+        {
+          "timestamp": 1708560000000,
+          "roi": 1.3989999999999896
+        },
+        {
+          "timestamp": 1708646400000,
+          "roi": 1.5209999999999924
+        },
+        {
+          "timestamp": 1708732800000,
+          "roi": 1.5209999999999924
+        },
+        {
+          "timestamp": 1708905600000,
+          "roi": 1.5209999999999924
+        },
+        {
+          "timestamp": 1708992000000,
+          "roi": 1.5209999999999924
+        },
+        {
+          "timestamp": 1709078400000,
+          "roi": 1.5209999999999924
+        },
+        {
+          "timestamp": 1709164800000,
+          "roi": 1.6299999999999955
+        },
+        {
+          "timestamp": 1709251200000,
+          "roi": 1.6299999999999955
+        },
+        {
+          "timestamp": 1709337600000,
+          "roi": 1.6299999999999955
+        },
+        {
+          "timestamp": 1709510400000,
+          "roi": 1.6299999999999955
+        },
+        {
+          "timestamp": 1709596800000,
+          "roi": 1.6299999999999955
+        },
+        {
+          "timestamp": 1709683200000,
+          "roi": 1.6299999999999955
+        },
+        {
+          "timestamp": 1709769600000,
+          "roi": 1.6299999999999955
+        },
+        {
+          "timestamp": 1709856000000,
+          "roi": 1.6299999999999955
+        },
+        {
+          "timestamp": 1709942400000,
+          "roi": 1.6299999999999955
+        },
+        {
+          "timestamp": 1710115200000,
+          "roi": 1.6299999999999955
+        },
+        {
+          "timestamp": 1710201600000,
+          "roi": 1.6299999999999955
+        },
+        {
+          "timestamp": 1710288000000,
+          "roi": 1.6299999999999955
+        },
+        {
+          "timestamp": 1710374400000,
+          "roi": 1.6299999999999955
+        },
+        {
+          "timestamp": 1710460800000,
+          "roi": 1.6299999999999955
+        },
+        {
+          "timestamp": 1710547200000,
+          "roi": 1.6299999999999955
+        },
+        {
+          "timestamp": 1710720000000,
+          "roi": 1.6299999999999955
+        },
+        {
+          "timestamp": 1710806400000,
+          "roi": 1.5899999999999976
+        },
+        {
+          "timestamp": 1710892800000,
+          "roi": 1.5899999999999976
+        },
+        {
+          "timestamp": 1710979200000,
+          "roi": 1.6589999999999918
+        },
+        {
+          "timestamp": 1711065600000,
+          "roi": 1.6589999999999918
+        },
+        {
+          "timestamp": 1711152000000,
+          "roi": 1.6589999999999918
+        },
+        {
+          "timestamp": 1711324800000,
+          "roi": 1.6589999999999918
+        },
+        {
+          "timestamp": 1711411200000,
+          "roi": 1.6589999999999918
+        },
+        {
+          "timestamp": 1711497600000,
+          "roi": 1.6589999999999918
+        },
+        {
+          "timestamp": 1711584000000,
+          "roi": 1.6589999999999918
+        },
+        {
+          "timestamp": 1711670400000,
+          "roi": 1.6589999999999918
+        },
+        {
+          "timestamp": 1711745940070,
+          "roi": 1.6589999999999918
+        }
+      ]
+    }
+  }
+}

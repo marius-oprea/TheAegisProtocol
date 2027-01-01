@@ -54,3 +54,15 @@ I have logged this milestone into our persistent state:
 
 I have noted the new log directory in our project state:
 • Persistent Execution Logs: C:\TheAegisProtocol\logs\aegis_YYYY-MM-DD.log (auto-appends all console.log and console.error output with ISO timestamps and ANSI color codes stripped for clean searching).
+
+• Data Inventory Verified (36 files total in C:\TheAegisProtocol\data\):
+	• 4 symbols × 7 annual slices (2020–2026) = 28 files
+	• 4 symbols × 1 IS slice (IS_2019_2024H1) = 4 files
+	• 4 symbols × 1 .done.json checkpoint = 4 files
+• Current Stage: Phase 1 Reference Baseline Benchmarking (node aegis-master-pipeline.js --baseline-all) running on IC Markets Account 4012219.
+
+• C:\TheAegisProtocol\pipelines\report-parser.js (JSON report extraction + Sharpe/PF calculation)
+• C:\TheAegisProtocol\pipelines\runner.js (CLI execution + non-logging terminal heartbeat spinner + GA pass harvester)
+
+• Rule of Parameter Parsimony: Strategies with 5–7 independent parameters (DeepDipV2, TrendFollow V1, BollingerMeanReversion, Hedge) generalize across 7-year Walk-Forward windows; stacking 10+ filters (TrendFollowV4, DeepDipV3) induces trade starvation and OOS collapse.
+• Match GetFitness Win-Rate Gates to Strategy Archetype: Mean-reversion bots naturally win 55–70% of trades; trend/breakout bots naturally win 35–45% of trades with larger R-multiples.

@@ -16,3 +16,10 @@
 - [ ] Verify combined correlation and max concurrent drawdown on IC Markets account `4012219`.
 
 • Max-Min Diversity Seeding + Sub-Space Partitioning: Upgrade generateSeedParameters() and writeOptParamsFile() to query ParameterRegistry before each GA pass, biasing seeds and sub-ranges toward unexplored regions of the parameter space so repeated --optimize runs progressively cover the full grid.
+
+• In Progress: DeepDipV2 (EURUSD H4) — node aegis-master-pipeline.js --optimize DeepDipV2 4
+• Queued Next:
+	1. TrendFollow (USDJPY H4) — node aegis-master-pipeline.js --optimize TrendFollow 4
+	2. BollingerMeanReversion (GBPUSD H4) — node aegis-master-pipeline.js --optimize BollingerMeanReversion 4 (with optional AdxMax regime filter if needed)
+	3. Hedge (AUDUSD H1) — node aegis-master-pipeline.js --optimize Hedge 4 (using updated GetFitness())
+	4. Bonus Phase 4: Fix the Max() lookback bug in VolatilityRangeExpansion.cs and test it on XAUUSD H4 as a 5th uncorrelated metals edge.

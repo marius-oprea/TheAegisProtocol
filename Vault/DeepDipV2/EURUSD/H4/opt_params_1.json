@@ -1,0 +1,53 @@
+{
+  "Parameters": [
+    {
+      "Name": "TrendSmaPeriod",
+      "Min": 80,
+      "Max": 220,
+      "Step": 15,
+      "Optimize": true
+    },
+    {
+      "Name": "ExitSmaPeriod",
+      "Min": 4,
+      "Max": 20,
+      "Step": 2,
+      "Optimize": true
+    },
+    {
+      "Name": "RsiPeriod",
+      "Min": 2,
+      "Max": 10,
+      "Step": 1,
+      "Optimize": true
+    },
+    {
+      "Name": "RsiOversold",
+      "Min": 10,
+      "Max": 25,
+      "Step": 3,
+      "Optimize": true
+    },
+    {
+      "Name": "RsiOverbought",
+      "Min": 75,
+      "Max": 90,
+      "Step": 3,
+      "Optimize": true
+    },
+    {
+      "Name": "AdxMax",
+      "Min": 20,
+      "Max": 45,
+      "Step": 5,
+      "Optimize": true
+    },
+    {
+      "Name": "HardSlAtr",
+      "Min": 5,
+      "Max": 15,
+      "Step": 1,
+      "Optimize": true
+    }
+  ]
+}
