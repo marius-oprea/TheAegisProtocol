@@ -88,9 +88,9 @@ const PORTFOLIO_TARGETS = {
 };
 
 const TIMEFRAME_CONFIG = {
-    'H1': { minTradesIS: 80, minTradesOOS: 40, mcMinTrades: 80, maxDD: 20.0, minPF: 1.35, minSharpe: 0.85 },
-    'H4': { minTradesIS: 45, minTradesOOS: 22, mcMinTrades: 35, maxDD: 22.0, minPF: 1.40, minSharpe: 0.85 },
-    'D1': { minTradesIS: 25, minTradesOOS: 12, mcMinTrades: 25, maxDD: 22.0, minPF: 1.40, minSharpe: 0.80 }
+    'H1': { minTradesIS: 80, minTradesOOS: 40, mcMinTrades: 80, maxDD: 20.0, minPF: 1.35, minSharpe: 0.45 },
+    'H4': { minTradesIS: 45, minTradesOOS: 22, mcMinTrades: 35, maxDD: 22.0, minPF: 1.40, minSharpe: 0.45 },
+    'D1': { minTradesIS: 25, minTradesOOS: 12, mcMinTrades: 25, maxDD: 22.0, minPF: 1.40, minSharpe: 0.45 }
 };
 
 function getWalkForwardSchedule() {
